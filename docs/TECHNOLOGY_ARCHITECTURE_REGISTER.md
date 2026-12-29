@@ -1,0 +1,250 @@
+# Technology Architecture Register — Microgames (Build 1)
+
+Este registro documenta cada tecnologia candidata adotada na Build técnica inicial, com responsabilidade, justificativa, dependências, alternativas, riscos e critérios de validação. Nenhuma tecnologia entra ou sai sem análise documentada.
+
+Status: Build técnica inicial — local, sem deploy, sem anúncios/pagamentos reais, sem infraestrutura paga.
+
+---
+
+## 1. Vite (v6)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Build server e empacotador do frontend web (ESM). |
+| Problema que resolve | Servir a aplicação React com hot-reload em dev e build otimizado para produção. |
+| Por que escolhida | Stack definida no AGENTS.md (React 19, Vite 8, ESM). Rápida, padrão, baixo custo. |
+| Integrações/dependências | React, TypeScript, @vitejs/plugin-react. |
+| Alternativas avaliadas | Webpack, Parcel (mais pesados, configuração mais complexa). |
+| Riscos/limitações | Apenas build-time; não é runtime. |
+| Requisitos de segurança | Nenhum segredo no bundle; variáveis VITE_* são públicas por definição. |
+| Impacto desempenho/acessibilidade | Build rápido, bom tempo de carregamento inicial. |
+| Custo dev/operação | Baixo (open source). |
+| Testes/evidências | `npm run build` bem-sucedido (273 KB JS, 86 KB gzip). |
+
+---
+
+## 2. React (v19)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Interface de usuário componentizada da aplicação web. |
+| Problema que resolve | Renderização declarativa, gerenciamento de estado de UI, rotas. |
+| Por que escolhida | Stack definida no handoff; ampla adoção, ecossistema maduro. |
+| Integrações/dependências | ReactDOM, react-router-dom, TypeScript. |
+| Alternativas avaliadas | Vue, Svelte, vanilla JS (não alinhados com stack do projeto). |
+| Riscos/limitações | Nenhum identificado nesta fase. |
+| Requisitos de segurança | Sem secrets no frontend; CSP aplicada. |
+| Impacto desempenho/acessibilidade | Renderização condicional, lazy load de rotas. |
+| Custo dev/operação | Baixo (open source). |
+| Testes/evidências | Testes de renderização (25 testes passando). |
+
+---
+
+## 3. TypeScript (v5.6)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Tipagem estática do código-fonte. |
+| Problema que resolve | Prevenir erros de tipos, documentar contratos de dados. |
+| Por que escolhida | Padrão do projeto; previne regressões em refatoração. |
+| Integrações/dependências | React, Vite. |
+| Alternativas avaliadas | JavaScript (sem tipagem — rejeitado por risco de erro). |
+| Riscos/limitações | Custo inicial de configuração. |
+| Requisitos de segurança | N/A (tipagem não é segurança). |
+| Impacto desempenho/acessibilidade | Sem impacto runtime (apenas compile-time). |
+| Custo dev/operação | Baixo (open source). |
+| Testes/evidências | `npx tsc --noEmit` sem erros. |
+
+---
+
+## 4. react-router-dom (v7)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Roteamento do lado do cliente (catálogo, detalhes, player). |
+| Problema que resolve | Navegação entre telas sem recarregar a página. |
+| Por que escolhida | Padrão para React; já citado no AGENTS.md (react-router-dom 7). |
+| Integrações/dependências | React. |
+| Alternativas avaliadas | Reach Router (descontinuado), roteamento manual (não justificado). |
+| Riscos/limitações | Requer Router context em testes (usado MemoryRouter). |
+| Requisitos de segurança | N/A. |
+| Impacto desempenho/acessibilidade | Navegação rápida, URLs compartilháveis. |
+| Custo dev/operação | Baixo (open source). |
+| Testes/evidências | Rotas funcionando em build e testes. |
+
+---
+
+## 5. vitest + @testing-library/react + jsdom
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Testes unitários e de renderização de componentes. |
+| Problema que validar | Isolamento do player, allowlist, erros, responsividade estrutural, entitlements. |
+| Por que escolhida | Integra nativa com Vite, jsdom para DOM em teste, sem dependência de navegador real. |
+| Integrações/dependências | Vite, jsdom, @testing-library/jest-dom. |
+| Alternativas avaliadas | Jest, Playwright (mais pesado; não justificado para Build 1). |
+| Riscos/limitações | jsdom não é navegador real; testes de renderização estrutural apenas. |
+| Requisitos de segurança | Nenhum dado real usado em testes. |
+| Impacto desempenho/acessibilidade | Testes rápidos, sem footprint de memória significativo. |
+| Custo dev/operação | Baixo (open source). |
+| Testes/evidências | 25 testes passando em 5 arquivos. |
+
+---
+
+## 6. GameAdapterRegistry (próprio) — desacoplamento de provedor
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Interface desacoplada para integração de provedores de jogos (GameMonetize candidato, demo local). |
+| Problema que evita | Acoplar a aplicação diretamente a um fornecedor específico; permitir troca de provedor sem alterar a aplicação. |
+| Por que escolhida | Handoff exige adaptador de provedor sem acoplamento direto. |
+| Integrações/dependências | DemoGameAdapter, GameMonetizeAdapter (estrutural apenas). |
+| Alternativas avaliadas | Injeção direta de GameMonetize (rejeitado — acoplamento proibido). |
+| Riscos/limitações | GameMonetize não ativado (aguardar confirmação escrita do fornecedor). |
+| Requisitos de segurança | Allowlist de origens; nenhum iframe de domínio arbitrário. |
+| Impacto desempenho/acessibilidade | Overhead insignificante (dispatch de método). |
+| Custo dev/operação | Baixo (código próprio). |
+| Testes/evidências | Testes de allowlist e validação de iframe passando. |
+
+---
+
+## 7. Allowlist de origens (próprio)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Lista de origens permitidas para iframes de jogos. |
+| Problema que resolve | Bloquear carregamento de iframes de domínios arbitrários (isolamento). |
+| Por que escolhida | Segurança central: jogos de terceiros são não confiáveis. |
+| Integrações/dependências | Usado por GamePlayer e gameAdapter. |
+| Alternativas avaliadas | Permitir qualquer origem (rejeitado — risco de segurança). |
+| Riscos/limitações | Lista vazia em demonstração; substituir por origens aprovadas em produção. |
+| Requisitos de segurança | Nenhum domínio arbitrário; origem separada para jogos. |
+| Impacto desempenho/acessibilidade | Nenhum impacto mensurável. |
+| Custo dev/operação | Baixo (código próprio). |
+| Testes/evidências | Testes de allowlist passando (rejeita origem não listada, aceita listada, não duplica). |
+
+---
+
+## 8. CSP + sandbox de iframe (próprio)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Content Security Policy da aplicação e atributo sandbox do iframe do jogo. |
+| Problema que resolve | Impedir execução de scripts não autorizados, popups, navegação fora do sandbox. |
+| Por que escolhida | Controle técnico obrigatório para execução de conteúdo de terceiros. |
+| Integrações/dependências | GamePlayer (iframe). |
+| Alternativas avaliadas | Sem CSP (rejeitado — risco de XSS). |
+| Riscos/limitações | frame-src preenchido dinamicamente a partir da allowlist. |
+| Requisitos de segurança | Sem inline scripts/styles; object-src 'none'; frame-ancestors 'none'. |
+| Impacto desempenho/acessibilidade | Nenhum impacto mensurável. |
+| Custo dev/operação | Baixo (código próprio). |
+| Testes/evidências | Estrutura definida; validação em build. |
+
+---
+
+## 9. Feature flags (próprio)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Desativar integrações de anúncios, pagamentos e Premium até aprovação humana. |
+| Problema que resolve | Garantir que nenhum anúncio real, pagamento real ou assinatura ative antes de aprovação. |
+| Por que escolhida | Handoff proíbe ativação de anúncios/pagamentos reais nesta build. |
+| Integrações/dependências | AdSlot, Stripe (placeholder), entitlements. |
+| Alternativas avaliadas | Remover código de integração (rejeitado — prepara para futura ativação controlada). |
+| Riscos/limitações | Flags default false; mudar exige revisão humana. |
+| Requisitos de segurança | Nenhum ID real, SDK ou tag ativo. |
+| Impacto desempenho/acessibilidade | Nenhum (flags são booleanos em memória). |
+| Custo dev/operação | Baixo (código próprio). |
+| Testes/evidências | AdSlot renderiza null quando desativado. |
+
+---
+
+## 10. Métricas sem fingerprinting (próprio)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Coleta mínima de eventos de produto, sem identificador de dispositivo/usuário. |
+| Problema que resolve | Medir uso sem rastrear indivíduos (privacidade por padrão). |
+| Por que escolhida | Handoff exige coleta mínima e sem fingerprinting. |
+| Integrações/dependências | GamePlayer, Catalog, AdSlot, Player. |
+| Alternativas avaliadas | Google Analytics, outras ferramentas de rastreamento (rejeitadas — rastreamento individual). |
+| Riscos/limitações | Limitado a eventos agregados anônimos; sem identificação de usuário único. |
+| Requisitos de segurança | anonymous: true em todos os eventos; eventos de teste separados dos de produção. |
+| Impacto desempenho/acessibilidade | Armazenamento em memória limitado a 1000 eventos. |
+| Custo dev/operação | Baixo (código próprio). |
+| Testes/evidências | Métricas registradas em testes de interação. |
+
+---
+
+## 11. Stripe Billing/Checkout (placeholder, modo de teste)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Interface preparada para assinaturas web (Stripe Checkout), webhooks, idempotência, entitlements. |
+| Problema que resolve | Preparar pagamento recorrente sem ativar cobranças reais. |
+| Por que escolhida | Stripe selecionado como primeiro provedor de assinatura web (handoff seção 25). |
+| Integrações/dependências | Backend (a implementar), webhook de Stripe, serviço de entitlements. |
+| Alternativas avaliadas | Mercado Pago (alternativa futura), Wise (não é gateway recorrente — rejeitado). |
+| Riscos/limitações | Chaves de teste apenas; nenhum pagamento ao vivo; preço configurado no servidor, nunca do frontend. |
+| Requisitos de segurança | Segredos apenas no backend (variáveis de ambiente fora do repositório); verificação de assinatura de webhook com corpo bruto; idempotência por event.id; sem dados de cartão armazenados. |
+| Impacto desempenho/acessibilidade | Nenhum no frontend (checkout hospedado pela Stripe). |
+| Custo dev/operação | Baixo em teste; tarifas do processador ao vivo (não ativado). |
+| Testes/evidências | Testes de entitlement (ativo, expirado, graça, idempotência de webhook). |
+
+---
+
+## 12. Serviço de entitlement único (próprio)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Normalizar direito Premium independentemente da origem (web Stripe, futuro Google Play/Apple). |
+| Problema que resolve | Evitar confiar em flag local no dispositivo; backend é fonte da verdade. |
+| Por que escolhida | Handoff exige entitlement único e validação pelo provedor. |
+| Integrações/dependências | Webhook Stripe, banco de desenvolvimento (a implementar). |
+| Alternativas avaliadas | Flag no localStorage (rejeitado — não é segurança). |
+| Riscos/limitações | Em memória nos testes; persistência em banco a implementar. |
+| Requisitos de segurança | Premium concedido apenas por evento de webhook confirmado e idempotente. |
+| Impacto desempenho/acessibilidade | Nenhum impacto mensurável. |
+| Custo dev/operação | Baixo (código próprio). |
+| Testes/evidências | 8 testes de entitlement passando. |
+
+---
+
+## Tecnologias NÃO adotadas nesta build (justificativa)
+
+| Tecnologia | Motivo de não adoção |
+|---|---|
+| AWS / EKS / Kubernetes | Prematuro; validar primeiro local e em ambientes econômicos (handoff seção 9). |
+| Docker | Não necessário para build web estática local. |
+| Terraform | Sem infraestrutura de nuvem provisionada. |
+| GitHub Actions | Sem CI/CD configurado nesta fase. |
+| Godot / Phaser / PixiJS | Jogos próprios não entram no escopo da Build 1 (catálogo de demonstração fictício). |
+| Mercado Pago / Wise | Não autorizados na Build 1 (apenas documentação de futura extensão). |
+| Google Play Billing / Apple IAP | Fase de aplicativos futura; não implementado agora. |
+| AdSense / H5 Games Ads / AdMob reais | Slots desativados por feature flag; nenhum ID real ou tag ativo. |
+| Cloudflare Pages/Workers | Avaliados para hospedagem futura; não provisionados nesta build (sem recursos pagos). |
+
+---
+
+## Critérios de validação da Build 1
+
+- [x] `npx tsc --noEmit` sem erros
+- [x] `npm test`: 25 testes passando em 5 arquivos
+- [x] `npm run build`: build bem-sucedido (273 KB JS, 86 KB gzip)
+- [x] Allowlist rejeita domínios arbitrários
+- [x] Player iframe usa sandbox mínimo e valida origem
+- [x] Nenhum anúncio/pagamento real ativado (feature flags false)
+- [x] Sem credenciais reais no repositório (placeholders apenas)
+- [x] Sem identidade visual definida (estrutura neutra)
+
+---
+
+## Decisões que ainda exigem aprovação
+
+- Nome, marca, identidade visual, direção artística (Figma).
+- Público prioritário e mercados de lançamento.
+- Confirmação escrita do GameMonetize para Premium sem anúncios e app nativo/WebView.
+- Stack final do aplicativo móvel.
+- Serviços de nuvem de produção (AWS vs. Cloudflare vs. outra).
+- Ativação de Stripe live mode e contas de anúncios aprovadas.
+- Licenças de jogos para catálogo real (não fictício).
