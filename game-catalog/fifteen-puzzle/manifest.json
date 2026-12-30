@@ -1,0 +1,38 @@
+{
+  "id": "own-fifteen-puzzle",
+  "name": "Fifteen Puzzle",
+  "category": "sort-puzzle",
+  "developer": "Lorenzo Cioni",
+  "origin": "open source",
+  "urlOriginal": "http://lorecioni.github.io/fifteen-puzzle-game/",
+  "repositorioOriginal": "https://github.com/lorecioni/fifteen-puzzle-game",
+  "versaoOuCommit": "cbf81d8ed1001b3c125fc170e13e30c64b92ca02 (2014-06-01)",
+  "licencaSPDX": "MIT",
+  "licencaAssets": {
+    "codigo": "MIT (Copyright 2014 Lorenzo Cioni)",
+    "fontes": "CeliaGarcia.ttf — licenca NAO declarada no repositorio (pendente verificacao, candidato SIL OFL)",
+    "imagens": "imagens do autor (sem licenca declarada individual — pendente)",
+    "icones": "img/favicon.* — sem licenca declarada (pendente)",
+    "bibliotecasJS": "jquery-2.1.1 (MIT), jquery-ui-1.10.4 (MIT ou GPLv2), jquery.touchSwipe (MIT), fastclick (MIT)"
+  },
+  "creditosObrigatorios": "Lorenzo Cioni — Fifteen Puzzle Game. Licenca MIT. O aviso de copyright e a permisso devem ser incluidos em copias ou partes substanciais do software.",
+  "permissaoHospedagemPropria": true,
+  "permissaoModificacao": true,
+  "permissaoComercial": true,
+  "permissaoPublicidade": true,
+  "permissaoPremium": true,
+  "permissaoAplicativos": true,
+  "dependencias": ["jQuery 2.1.1 (MIT)", "jQuery UI 1.10.4 (MIT ou GPLv2)", "jquery.touchSwipe (MIT)", "fastclick (MIT)"],
+  "modificacoesRealizadas": [
+    "index.html limpo para embarcacao em iframe: removidos scripts de rastreamento/terceiros (Facebook SDK, Twitter widgets, Google Analytics UA-30452652-5), meta tags og:* externas e botoes de compartilhamento social",
+    "removidas secoes de placar/desafios que dependiam de backend PHP externo (bastapuntoesclamativo.it); o jogo base (grade, teclado, toque) funciona sem dependencias externas",
+    "referencias ao endereco lorecioni.github.io removidas do HTML"
+  ],
+  "observacoes": "Licenca do codigo comprovada (MIT). Algumas fontes/imagens nao tem licenca declarada no repositorio (pendente verificacao); nao bloqueiam aprovacao do codigo, mas devem ser resolvidas antes de uso em app nativo ou merchandising.",
+  "statusAuditoria": "APPROVED",
+  "evidenciaDocumental": [
+    "game-catalog/fifteen-puzzle/LICENSE.txt (MIT, copyright 2014 Lorenzo Cioni)",
+    "repositorio original: github.com/lorecioni/fifteen-puzzle-game",
+    "arquivos fonte incorporados em game-catalog/fifteen-puzzle/"
+  ]
+}

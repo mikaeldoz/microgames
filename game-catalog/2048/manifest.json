@@ -1,0 +1,35 @@
+{
+  "id": "own-2048",
+  "name": "2048",
+  "category": "puzzle",
+  "developer": "Gabriele Cirulli",
+  "origin": "open source",
+  "urlOriginal": "https://gabrielecirulli.github.io/2048/",
+  "repositorioOriginal": "https://github.com/gabrielecirulli/2048",
+  "versaoOuCommit": "478b6ec346e3787f589e4af751378d06ded4cbbc (2024-10-24)",
+  "licencaSPDX": "MIT",
+  "licencaAssets": {
+    "codigo": "MIT (Copyright 2014 Gabriele Cirulli)",
+    "fontes": "Clear Sans (Intel) — Apache-2.0 (pendente confirmacao de arquivo de licenca no repositorio)",
+    "imagens": "sem imagens externas (estilo via CSS)",
+    "icones": "favicon.ico e meta/ — sem licenca declarada (pendente)",
+    "sons": "nao ha sons",
+    "musica": "nao ha musica"
+  },
+  "creditosObrigatorios": "Gabriele Cirulli — 2048. Licenca MIT. O aviso de copyright e a permisso devem ser incluidos em copias ou partes substanciais do software.",
+  "permissaoHospedagemPropria": true,
+  "permissaoModificacao": true,
+  "permissaoComercial": true,
+  "permissaoPublicidade": true,
+  "permissaoPremium": true,
+  "permissaoAplicativos": true,
+  "dependencias": ["polifilas de navegador (animframe, bind, classlist) — sem dependencias externas de terceiros"],
+  "modificacoesRealizadas": [],
+  "observacoes": "Jogo web nativo (HTML/JS/CSS), sem scripts de terceiros, sem rastreamento, sem backend externo. Adequado para iframe isolado em origem separada.",
+  "statusAuditoria": "APPROVED",
+  "evidenciaDocumental": [
+    "game-catalog/2048/LICENSE.txt (MIT, copyright 2014 Gabriele Cirulli)",
+    "repositorio original: github.com/gabrielecirulli/2048",
+    "arquivos fonte incorporados em game-catalog/2048/"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "catalogo": "Microgames — Catalogo proprio de microgames",
+  "versao": "0.1.0",
+  "origem": "próprio / open source hospedado",
+  "politica": "Somente jogos com status APPROVED sao disponibilizados. Jogos com licenca nao comprovada nao sao distribuidos.",
+  "games": [
+    {
+      "id": "own-2048",
+      "name": "2048",
+      "category": "puzzle",
+      "provider": "own",
+      "developer": "Gabriele Cirulli",
+      "status": "APPROVED",
+      "licencaSPDX": "MIT",
+      "caminhoJogo": "game-catalog/2048/index.html",
+      "caminhoManifest": "game-catalog/2048/manifest.json",
+      "caminhoOrigem": "game-catalog/2048/ORIGIN.md",
+      "web_allowed": true,
+      "android_allowed": false,
+      "ios_allowed": false,
+      "platform_ads_allowed": false,
+      "ad_free_allowed": true,
+      "provider_managed_ads": false,
+      "source": "MIT — github.com/gabrielecirulli/2048"
+    },
+    {
+      "id": "own-fifteen-puzzle",
+      "name": "Fifteen Puzzle",
+      "category": "sort-puzzle",
+      "provider": "own",
+      "developer": "Lorenzo Cioni",
+      "status": "APPROVED",
+      "licencaSPDX": "MIT",
+      "caminhoJogo": "game-catalog/fifteen-puzzle/index.html",
+      "caminhoManifest": "game-catalog/fifteen-puzzle/manifest.json",
+      "caminhoOrigem": "game-catalog/fifteen-puzzle/ORIGIN.md",
+      "web_allowed": true,
+      "android_allowed": false,
+      "ios_allowed": false,
+      "platform_ads_allowed": false,
+      "ad_free_allowed": true,
+      "provider_managed_ads": false,
+      "source": "MIT — github.com/lorecioni/fifteen-puzzle-game"
+    }
+  ],
+  "emRevisaoOuRejeitados": [
+    {
+      "id": "candidate-water-sort",
+      "name": "Water Sort",
+      "repositorio": "https://github.com/sidhant947/water-sort",
+      "licencaSPDX": "GPL-3.0",
+      "status": "NEEDS_PERMISSION",
+      "motivo": "Copyleft forte (GPL-3.0): trabalhos derivados exigem divulgacao de codigo fonte sob GPL-3.0, conflitando com modelo proprietario/comercial da plataforma. Reavaliar com permissao escrita ou licenca permissiva."
+    },
+    {
+      "id": "candidate-stick-portal",
+      "name": "Stick Portal",
+      "repositorio": "https://github.com/glinden/stick-portal",
+      "licencaSPDX": null,
+      "status": "NEEDS_PERMISSION",
+      "motivo": "Nao ha licenca declarada no repositorio (todos os direitos reservados por default). Nao e distribuivel sem permissao escrita do autor."
+    }
+  ]
+}

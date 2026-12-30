@@ -3,7 +3,7 @@
  * Sem identidade visual; apenas contratos de dados.
  */
 
-export type GameCategory = 'satisfying' | 'sort-puzzle' | 'physics' | 'mini-simulation';
+export type GameCategory = 'satisfying' | 'sort-puzzle' | 'puzzle' | 'physics' | 'mini-simulation';
 
 export type GameProvider = 'demo' | 'gamemonetize' | 'own' | 'licensed';
 

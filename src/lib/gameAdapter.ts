@@ -6,13 +6,19 @@
  */
 
 import type { Game, GameProvider } from '../types';
-import { isOriginAllowed } from './allowlist';
+import { isOriginAllowed, getAllowedOrigins } from './allowlist';
+import { getGamesOrigin } from './gameOrigin';
 
 export interface GameProviderAdapter {
   provider: GameProvider;
   listGames(): Promise<Game[]>;
   getGameUrl(gameId: string): Promise<string>;
   isSupported(game: Game): boolean;
+  commercialRights(): {
+    ads: boolean;
+    premium: boolean;
+    mobileApp: boolean;
+  };
 }
 
 export class DemoGameAdapter implements GameProviderAdapter {
@@ -38,6 +44,10 @@ export class DemoGameAdapter implements GameProviderAdapter {
   isSupported(game: Game): boolean {
     return game.provider === 'demo';
   }
+
+  commercialRights() {
+    return { ads: false, premium: false, mobileApp: false };
+  }
 }
 
 export class GameMonetizeAdapter implements GameProviderAdapter {
@@ -53,6 +63,59 @@ export class GameMonetizeAdapter implements GameProviderAdapter {
 
   isSupported(game: Game): boolean {
     return game.provider === 'gamemonetize';
+  }
+
+  commercialRights() {
+    return { ads: false, premium: false, mobileApp: false };
+  }
+}
+
+export class OwnGameAdapter implements GameProviderAdapter {
+  provider = 'own' as GameProvider;
+
+  async listGames(): Promise<Game[]> {
+    const { ownGames } = await import('../data/ownCatalog');
+    return [...ownGames];
+  }
+
+  async getGameUrl(gameId: string): Promise<string> {
+    const { getOwnGameById } = await import('../data/ownCatalog');
+    const game = getOwnGameById(gameId);
+    if (!game || !game.assets.iframeUrl) {
+      throw new Error(`Jogo próprio não encontrado ou sem URL de iframe: ${gameId}`);
+    }
+    const url = game.assets.iframeUrl;
+    if (!isOriginAllowed(new URL(url).origin)) {
+      throw new Error(`Origem não permitida na allowlist: ${url}`);
+    }
+    return url;
+  }
+
+  isSupported(game: Game): boolean {
+    return game.provider === 'own';
+  }
+
+  commercialRights() {
+    return { ads: true, premium: true, mobileApp: false };
+  }
+}
+
+/**
+ * Resolve uma URL de iframe possivelmente relativa para absoluta,
+ * usando a origem configurada dos jogos (VITE_GAMES_ORIGIN) ou, localmente,
+ * a origem da aplicação. Usado para montar as URLs dos jogos próprios antes
+ * da validação na allowlist.
+ */
+export function resolveIframeUrl(iframeUrl: string): string {
+  try {
+    const parsed = new URL(iframeUrl);
+    return parsed.href;
+  } catch {
+    const origin = getGamesOrigin();
+    if (!origin) {
+      return iframeUrl;
+    }
+    return new URL(iframeUrl, origin).href;
   }
 }
 
@@ -74,12 +137,20 @@ export class GameAdapterRegistry {
   listProviders(): GameProvider[] {
     return this.adapters.map((a) => a.provider);
   }
+
+  /**
+   * Retorna uma cópia das origens permitidas atualmente.
+   */
+  listAllowedOrigins(): string[] {
+    return getAllowedOrigins();
+  }
 }
 
 export const gameAdapterRegistry = new GameAdapterRegistry();
 
 gameAdapterRegistry.register(new DemoGameAdapter());
 gameAdapterRegistry.register(new GameMonetizeAdapter());
+gameAdapterRegistry.register(new OwnGameAdapter());
 
 export function validateIframeUrl(url: string): { ok: boolean; origin?: string; error?: string } {
   try {

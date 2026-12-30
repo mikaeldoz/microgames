@@ -4,21 +4,33 @@
  */
 
 import { useParams } from 'react-router-dom';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { demoGames } from '../data/demoCatalog';
+import { ownGames } from '../data/ownCatalog';
 import { metrics } from '../lib/metrics';
+import type { Game } from '../types';
 
 export function GameDetail() {
   const { id } = useParams<{ id: string }>();
-  const [game, setGame] = useState<typeof demoGames[number] | null>(null);
-
   const gameId = id ?? '';
-  const found = demoGames.find((g) => g.id === gameId);
 
-  if (found) {
-    setGame(found);
-    metrics.record({ name: 'game_detail_view', test: true });
-  }
+  // Busca o jogo nos catalógos (próprio e demonstração).
+  const allGames: Game[] = [...ownGames, ...demoGames];
+  const found = allGames.find((g) => g.id === gameId);
+
+  const [game, setGame] = useState<typeof demoGames[number] | null>(found ?? null);
+
+  // Sincroniza o estado quando o parâmetro da rota muda.
+  useEffect(() => {
+    setGame(found ?? null);
+  }, [found, gameId]);
+
+  // Métrica registrada após a renderização (evita efeito colateral durante o render).
+  useEffect(() => {
+    if (game) {
+      metrics.record({ name: 'game_detail_view', test: true });
+    }
+  }, [game]);
 
   if (!game) {
     return (

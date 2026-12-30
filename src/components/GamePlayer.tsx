@@ -8,7 +8,7 @@
 
 import { useEffect, useState, useCallback } from 'react';
 import type { Game } from '../types';
-import { validateIframeUrl } from '../lib/gameAdapter';
+import { validateIframeUrl, resolveIframeUrl } from '../lib/gameAdapter';
 import { getSandboxAttribute } from '../lib/csp';
 import { metrics } from '../lib/metrics';
 
@@ -34,7 +34,8 @@ export function GamePlayer({ game, onError }: GamePlayerProps) {
       return;
     }
 
-    const validation = validateIframeUrl(game.assets.iframeUrl);
+    const resolvedUrl = resolveIframeUrl(game.assets.iframeUrl);
+    const validation = validateIframeUrl(resolvedUrl);
     if (!validation.ok) {
       const msg = `Origem bloqueada pelo player: ${validation.error}`;
       setError(msg);
@@ -44,7 +45,7 @@ export function GamePlayer({ game, onError }: GamePlayerProps) {
     }
 
     metrics.record({ name: 'game_start_attempt', test: true });
-    setSrc(game.assets.iframeUrl);
+    setSrc(resolvedUrl);
   }, [game, onError]);
 
   useEffect(() => {

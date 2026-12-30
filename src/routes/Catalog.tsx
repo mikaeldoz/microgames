@@ -1,20 +1,30 @@
 /**
  * Rota do catálogo — estrutura neutra, sem identidade visual.
- * Lista os jogos do catálogo de demonstração (metadados fictícios).
+ * Lista jogos próprios aprovados (hospedados por nós) e registros de demonstração
+ * (metadados fictícios, sem URL de jogo). Jogos próprios são jogáveis; demonstrações são placeholders.
  */
 
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { demoGames, demoCategories } from '../data/demoCatalog';
+import { ownGames, ownCategories } from '../data/ownCatalog';
 import type { Game, GameCategory } from '../types';
 import { metrics } from '../lib/metrics';
+
+const allCategories = [
+  { key: 'all', label: 'Todos' },
+  ...demoCategories,
+  ...ownCategories.filter((c) => !demoCategories.some((d) => d.key === c.key)),
+];
 
 export function Catalog() {
   const [category, setCategory] = useState<GameCategory | 'all'>('all');
 
+  const allGames: Game[] = [...ownGames, ...demoGames];
+
   const filteredGames = category === 'all'
-    ? demoGames
-    : demoGames.filter((g) => g.category === category);
+    ? allGames
+    : allGames.filter((g) => g.category === category);
 
   const handleCategoryChange = (key: GameCategory | 'all') => {
     setCategory(key);
@@ -28,18 +38,11 @@ export function Catalog() {
   return (
     <main data-testid="catalog">
       <section data-testid="catalog-categories">
-        <button
-          data-testid={`category-all`}
-          onClick={() => handleCategoryChange('all')}
-          aria-pressed={category === 'all'}
-        >
-          Todos
-        </button>
-        {demoCategories.map((c) => (
+        {allCategories.map((c) => (
           <button
             key={c.key}
             data-testid={`category-${c.key}`}
-            onClick={() => handleCategoryChange(c.key as GameCategory)}
+            onClick={() => handleCategoryChange(c.key as GameCategory | 'all')}
             aria-pressed={category === c.key}
           >
             {c.label}
@@ -57,6 +60,9 @@ export function Catalog() {
               <p data-testid={`game-desc-${game.id}`}>{game.description}</p>
               <p data-testid={`game-provider-${game.id}`}>
                 Provedor: {game.provider}
+              </p>
+              <p data-testid={`game-status-${game.id}`}>
+                Status: {game.permissions.approvalStatus}
               </p>
               <Link to={`/jogo/${game.id}`}>
                 <button data-testid={`game-open-${game.id}`} onClick={() => handleGameClick(game)}>
