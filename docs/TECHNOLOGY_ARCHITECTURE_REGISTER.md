@@ -210,6 +210,57 @@ Status: Build técnica inicial — local, sem deploy, sem anúncios/pagamentos r
 
 ---
 
+## 13. OwnGameAdapter + game-catalog/ (próprio) — jogos próprios isolados
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Exposição dos jogos próprios aprovados (hospedados por nós) pelo GameAdapterRegistry, desacoplada da aplicação. |
+| Problema que resolve | Permite adicionar/remover jogos próprios sem alterar o catálogo principal; cada jogo é um pacote isolado em `game-catalog/<jogo>/`. |
+| Por que escolhida | Handoff exige jogos próprios como pacotes isolados, sem misturar arquivos de jogo com o código da aplicação. |
+| Integrações/dependências | `src/data/ownCatalog.ts`, `src/lib/gameOrigin.ts`, GameAdapterRegistry, allowlist, CSP/sandbox. |
+| Alternativas avaliadas | Embutir arquivos de jogo no bundle principal (rejeitado — viola isolamento e separação de origens). |
+| Riscos/limitações | Jogos servidos em mesma origem em desenvolvimento local (VITE_GAMES_ORIGIN não definido); em produção devem estar em origem separada listada na allowlist. |
+| Requisitos de segurança | Origem na allowlist; iframe sandbox mínimo; nenhum token/credencial exposto ao contexto do jogo. |
+| Impacto desempenho/acessibilidade | Jogos carregam sob demanda via iframe; tamanho do bundle principal não cresce com os jogos. |
+| Custo dev/operação | Baixo (arquivos estáticos próprios). |
+| Testes/evidências | `tests/ownAdapter.test.ts` (listagem, isSupported, getGameUrl com allowlist, commercialRights). |
+
+---
+
+## 14. gameOrigin / VITE_GAMES_ORIGIN (próprio) — origem separada dos jogos
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Define a origem de onde os jogos próprios são servidos (`src/lib/gameOrigin.ts`). |
+| Problema que resolve | Garantir que jogos rodem em origem separada da aplicação, sem acesso a credenciais/cookies/tokens da plataforma. |
+| Por que escolhida | Handoff exige jogos em origem separada; Vite `import.meta.env.VITE_GAMES_ORIGIN` permite configurar sem hardcode. |
+| Integrações/dependências | Usado por `resolveIframeUrl` em `src/lib/gameAdapter.ts` e por `ownCatalog.ts` para montar URLs dos jogos. |
+| Alternativas avaliadas | Hardcode da origem (rejeitado — não portável entre dev/produção). |
+| Riscos/limitações | Em desenvolvimento local recai sobre `window.location.origin` (mesma origem); produção exige `VITE_GAMES_ORIGIN` apontando para origem separada na allowlist. |
+| Requisitos de segurança | Nunca expor tokens da plataforma; origem validada na allowlist antes do carregamento do iframe. |
+| Impacto desempenho/acessibilidade | Nenhum impacto mensurável (resolução de string em build/render). |
+| Custo dev/operação | Baixo (código próprio, variável de ambiente). |
+| Testes/evidências | `tests/ownCatalog.test.ts` (URL absoluta aponta para origem dos jogos). |
+
+---
+
+## 15. Registro de catalogo e licenca (próprio)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Documentar, para cada jogo, ID, categoria, desenvolvedor, origem, URLs, versão/commit, licença SPDX, licença dos assets, créditos, permissões (hospedagem, modificação, comercial, publicidade, Premium, aplicativos), dependências, status de auditoria e evidência. |
+| Problema que resolve | Comprovar legalidade de distribuição antes de disponibilizar qualquer jogo; suportar múltiplas origens sem depender de um único fornecedor. |
+| Por que escolhida | Handoff exige registro obrigatório de licenciamento e manifesto legível por máquina. |
+| Integrações/dependências | `docs/GAME_CATALOG_AND_LICENSE_REGISTER.md`, `game-catalog/catalog.index.json`, `game-catalog/<jogo>/manifest.json`, `game-catalog/<jogo>/ORIGIN.md`. |
+| Alternativas avaliadas | Sem registro (rejeitado — risco de distribuir jogos sem direitos comprovados). |
+| Riscos/limitações | Alguns assets (fontes/ícones) têm licença não declarada nos repositórios origem; marcados como pendente de verificação, não bloqueiam o código (MIT comprovado). |
+| Requisitos de segurança | Somente jogos `APPROVED` entram no catálogo comercial próprio; jogos `NEEDS_PERMISSION`/`REJECTED` são documentados e não distribuídos. |
+| Impacto desempenho/acessibilidade | Nenhum (documentação e manifesto estático). |
+| Custo dev/operação | Baixo (documentação própria). |
+| Testes/evidências | Dois jogos APPROVED (2048, Fifteen Puzzle) com licença MIT comprovada; dois candidatos NEEDS_PERMISSION (Water Sort GPL-3.0, Stick Portal sem licença). |
+
+---
+
 ## Tecnologias NÃO adotadas nesta build (justificativa)
 
 | Tecnologia | Motivo de não adoção |
@@ -226,25 +277,29 @@ Status: Build técnica inicial — local, sem deploy, sem anúncios/pagamentos r
 
 ---
 
-## Critérios de validação da Build 1
+## Critérios de validação da Build 2 (catalogo próprio)
 
 - [x] `npx tsc --noEmit` sem erros
-- [x] `npm test`: 25 testes passando em 5 arquivos
-- [x] `npm run build`: build bem-sucedido (273 KB JS, 86 KB gzip)
+- [x] `npm test`: 37 testes passando em 7 arquivos (inclui catalogo próprio e OwnGameAdapter)
+- [x] `npm run build`: build bem-sucedido (275 KB JS, 87 KB gzip)
 - [x] Allowlist rejeita domínios arbitrários
-- [x] Player iframe usa sandbox mínimo e valida origem
+- [x] Player iframe resolve URL relativa contra a origem dos jogos e valida origem na allowlist
 - [x] Nenhum anúncio/pagamento real ativado (feature flags false)
 - [x] Sem credenciais reais no repositório (placeholders apenas)
 - [x] Sem identidade visual definida (estrutura neutra)
+- [x] Dois jogos APPROVED incorporados com licença MIT comprovada (2048, Fifteen Puzzle)
+- [x] Registros NEEDS_PERMISSION documentados (Water Sort GPL-3.0, Stick Portal sem licença)
 
 ---
 
 ## Decisões que ainda exigem aprovação
 
 - Nome, marca, identidade visual, direção artística (Figma).
+- **Licença open source do produto:** não definida. Comparar AGPL-3.0 (copyleft forte, obriga divulgação de fonte de derivados) vs Apache-2.0 (permissivo, patentes expressas, compatível com modelo comercial). Escolher antes de publicar como open source.
 - Público prioritário e mercados de lançamento.
 - Confirmação escrita do GameMonetize para Premium sem anúncios e app nativo/WebView.
+- Verificação de licença de assets (fontes/ícones) de 2048 (Clear Sans) e Fifteen Puzzle (CeliaGarcia.ttf, imagens) antes de app nativo/merchandising.
 - Stack final do aplicativo móvel.
 - Serviços de nuvem de produção (AWS vs. Cloudflare vs. outra).
 - Ativação de Stripe live mode e contas de anúncios aprovadas.
-- Licenças de jogos para catálogo real (não fictício).
+- Licenças de jogos para catálogo real (não fictício) — GameMonetize, GameDistribution, GameZipper, MarketJS, GamePix, Playgama.
