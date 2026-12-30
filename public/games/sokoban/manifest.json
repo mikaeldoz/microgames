@@ -1,0 +1,30 @@
+{
+  "id": "ext-crate-shift",
+  "name": "Crate Shift",
+  "category": "puzzle",
+  "categoryLabel": "Puzzle & logic",
+  "developer": "prateek121",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/prateek121/90s-games",
+  "sourceSlug": "sokoban",
+  "sourceCommit": "96fdf68eb30404d315bcb77bde3b2585c7e9844d",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:dfe99e534d0207c1e746b118123705854bad12c47b65dd042a03d6fd65cfd409",
+  "fileSize": 24002,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.881Z",
+  "notes": "Importado de 90s Games (https://github.com/prateek121/90s-games) no commit 96fdf68eb30404d315bcb77bde3b2585c7e9844d. Licenca MIT."
+}

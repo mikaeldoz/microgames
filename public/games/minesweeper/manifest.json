@@ -1,0 +1,30 @@
+{
+  "id": "ext-minesweeper",
+  "name": "Minefield Logic",
+  "category": "puzzle",
+  "categoryLabel": "Puzzle & logic",
+  "developer": "prateek121",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/prateek121/90s-games",
+  "sourceSlug": "minesweeper",
+  "sourceCommit": "96fdf68eb30404d315bcb77bde3b2585c7e9844d",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:48cec61acd2f5d0df9e12ee601febff3f2943d06f235dae829162d688228a73c",
+  "fileSize": 30242,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.875Z",
+  "notes": "Importado de 90s Games (https://github.com/prateek121/90s-games) no commit 96fdf68eb30404d315bcb77bde3b2585c7e9844d. Licenca MIT."
+}

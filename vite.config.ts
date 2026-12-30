@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const GAME_CATALOG_DIR = path.resolve(__dirname, 'game-catalog');
+const PUBLIC_GAMES_DIR = path.resolve(__dirname, 'public/games');
 
 const MIME_BY_EXT: Record<string, string> = {
   '.html': 'text/html',
@@ -24,24 +25,23 @@ const MIME_BY_EXT: Record<string, string> = {
 };
 
 /**
- * Plugin de desenvolvimento: serve o diretório game-catalog/ em /game-catalog/.
- * Em produção, os jogos são servidos em origem separada (ex: Cloudflare Pages
- * projeto distinto / CDN) e configurados via VITE_GAMES_ORIGIN.
+ * Serve um diretorio de jogos em um prefixo de URL dado.
+ * Em producao, os jogos sao servidos em origem separada via VITE_GAMES_ORIGIN.
  */
-function serveGameCatalog(): Plugin {
+function serveGamesDir(prefix: string, dir: string): Plugin {
   return {
-    name: 'serve-game-catalog',
+    name: `serve-${prefix}`,
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const url = req.url as string;
-        if (!url.startsWith('/game-catalog/')) {
+        if (!url.startsWith(`/${prefix}/`)) {
           return next();
         }
 
-        const relPath = url.slice('/game-catalog/'.length);
-        // evita travessia de diretório
+        const relPath = url.slice(`/${prefix}/`.length);
+        // evita travessia de diretorio
         const safePath = path.normalize(relPath).replace(/^(\.\.(\/|$))+/, '');
-        const filePath = path.join(GAME_CATALOG_DIR, safePath);
+        const filePath = path.join(dir, safePath);
 
         try {
           if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
@@ -72,7 +72,11 @@ function serveGameCatalog(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [react(), serveGameCatalog()],
+  plugins: [
+    react(),
+    serveGamesDir('game-catalog', GAME_CATALOG_DIR),
+    serveGamesDir('games', PUBLIC_GAMES_DIR),
+  ],
   test: {
     environment: 'jsdom',
     globals: true,

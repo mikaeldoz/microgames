@@ -7,6 +7,7 @@ import { useParams } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { demoGames } from '../data/demoCatalog';
 import { ownGames } from '../data/ownCatalog';
+import { getExternalGames } from '../data/externalCatalog';
 import { metrics } from '../lib/metrics';
 import type { Game } from '../types';
 
@@ -14,8 +15,8 @@ export function GameDetail() {
   const { id } = useParams<{ id: string }>();
   const gameId = id ?? '';
 
-  // Busca o jogo nos catalógos (próprio e demonstração).
-  const allGames: Game[] = [...ownGames, ...demoGames];
+  // Busca o jogo em todos os catalógos (próprio, externo e demonstração).
+  const allGames: Game[] = [...ownGames, ...getExternalGames(), ...demoGames];
   const found = allGames.find((g) => g.id === gameId);
 
   const [game, setGame] = useState<typeof demoGames[number] | null>(found ?? null);

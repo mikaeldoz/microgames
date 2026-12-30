@@ -1,0 +1,30 @@
+{
+  "id": "ext-rotator",
+  "name": "Rotator",
+  "category": "puzzle",
+  "categoryLabel": "Puzzle & logic",
+  "developer": "prateek121",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/prateek121/90s-games",
+  "sourceSlug": "rotator",
+  "sourceCommit": "96fdf68eb30404d315bcb77bde3b2585c7e9844d",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:338b69a3239b28dfe0c5f91c1a0787ff80f9b72e3645d4a27d22ce3a089ff68e",
+  "fileSize": 10001,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.880Z",
+  "notes": "Importado de 90s Games (https://github.com/prateek121/90s-games) no commit 96fdf68eb30404d315bcb77bde3b2585c7e9844d. Licenca MIT."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ext-brick-blaster",
+  "name": "Brick Blaster",
+  "category": "arcade-reflex",
+  "categoryLabel": "Arcade & reflex",
+  "developer": "prateek121",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/prateek121/90s-games",
+  "sourceSlug": "brick-blaster",
+  "sourceCommit": "96fdf68eb30404d315bcb77bde3b2585c7e9844d",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:1382ff5cc5ca9291e464d21faf2465f54596c0992557c5d4cb1932e71b2ddd29",
+  "fileSize": 23587,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.866Z",
+  "notes": "Importado de 90s Games (https://github.com/prateek121/90s-games) no commit 96fdf68eb30404d315bcb77bde3b2585c7e9844d. Licenca MIT."
+}

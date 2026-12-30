@@ -1,11 +1,11 @@
 # Custos — Microgames
 
 **Produto:** Microgames — plataforma de microgames casuais  
-**Versão:** Build 2 (catálogo próprio)  
+**Versão:** Build 3 (137 jogos externos open source)  
 **Data:** 2026-12-30  
 **Princípio:** primeira prioridade é manter a operação sem despesas obrigatórias. Não provisionar serviço pago nem infraestrutura paga nesta missão.
 
-## Custos atuais (Build 2)
+## Custos atuais (Build 3)
 
 | Item | Custo | Observação |
 |---|---|---|
@@ -13,13 +13,26 @@
 | Hospedagem | R$ 0 | Não há deploy; operação local apenas. |
 | Domínio | R$ 0 | Nenhum registrado. |
 | SSL/TLS | R$ 0 | Não aplicável sem deploy. |
-| Armazenamento de assets (jogos próprios) | R$ 0 | Arquivos estáticos no repositório (`game-catalog/`). |
+| Armazenamento de assets (jogos próprios + externos) | R$ 0 | ~18 MB para 137 jogos (580 arquivos) no repositório (`public/games/`). |
 | Banco de dados / backend | R$ 0 | Não implementado (Stripe/Supabase apenas preparados como placeholders). |
 | Anúncios (AdSense / H5 Games / AdMob) | R$ 0 | Desativados por feature flag; nenhum ID real, nenhuma conta ativada. |
 | Pagamentos/assinaturas (Stripe) | R$ 0 | Apenas modo de teste com placeholders; Stripe Live não ativado. |
 | CI/CD | R$ 0 | Nenhum pipeline configurado (GitHub Actions não adotado). |
 | Monitoramento/observabilidade | R$ 0 | Nenhum serviço contratado (OpenTelemetry/Prometheus/Grafana apenas no Architecture Register como avaliação futura). |
 | **Total mensal atual** | **R$ 0** | |
+
+## Estimativa de armazenamento e transferência (137 jogos)
+
+| Item | Valor | Observação |
+|---|---|---|
+| Tamanho total dos jogos (disco) | ~25 MB | `du -sh public/games/` |
+| Tamanho total dos jogos (aparente) | ~18 MB | `du -sh --apparent-size public/games/` |
+| Número de arquivos | 580 | `find public/games/ -type f \| wc -l` |
+| Tamanho médio por jogo | ~130 KB | 18 MB / 137 jogos |
+| Transferência estimada por sessão | < 1 MB | Cada jogo carrega sob demanda via iframe; apenas o jogo jogado é baixado |
+| Bundle principal da aplicação | 349 KB JS (94 KB gzip) | `npm run build` |
+
+## Custos potenciais (futuro, não decididos)
 
 ## Custos potenciais (futuro, não decididos)
 

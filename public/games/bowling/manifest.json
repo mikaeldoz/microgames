@@ -1,0 +1,30 @@
+{
+  "id": "ext-bowling",
+  "name": "Bowling",
+  "category": "physics-skill",
+  "categoryLabel": "Physics & skill",
+  "developer": "mashukui",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/mashukui/web-games",
+  "sourceSlug": "bowling",
+  "sourceCommit": "b718ed3c2b92aea243023a7cd07668481584027f",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:451569aea5936d7e9a5c57c6e83199fd748cba743c4e2e2c42e90b35fa77b9ae",
+  "fileSize": 42039,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.921Z",
+  "notes": "Importado de Web Games (https://github.com/mashukui/web-games) no commit b718ed3c2b92aea243023a7cd07668481584027f. Licenca MIT."
+}

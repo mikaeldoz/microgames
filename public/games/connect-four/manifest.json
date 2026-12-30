@@ -1,0 +1,30 @@
+{
+  "id": "ext-four-in-a-row",
+  "name": "Four in a Row",
+  "category": "puzzle",
+  "categoryLabel": "Puzzle & logic",
+  "developer": "mashukui",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/mashukui/web-games",
+  "sourceSlug": "connect-four",
+  "sourceCommit": "b718ed3c2b92aea243023a7cd07668481584027f",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:9457d950a548793903b1f15700f6564aaad501a049ed588f55bf314f9d5150aa",
+  "fileSize": 20414,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.891Z",
+  "notes": "Importado de Web Games (https://github.com/mashukui/web-games) no commit b718ed3c2b92aea243023a7cd07668481584027f. Licenca MIT."
+}

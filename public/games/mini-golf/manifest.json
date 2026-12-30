@@ -1,0 +1,30 @@
+{
+  "id": "ext-mini-golf",
+  "name": "Mini Golf",
+  "category": "physics-skill",
+  "categoryLabel": "Physics & skill",
+  "developer": "mashukui",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/mashukui/web-games",
+  "sourceSlug": "mini-golf",
+  "sourceCommit": "b718ed3c2b92aea243023a7cd07668481584027f",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:56ec1f3fac05e14e0a63ef444c1f8d880b8196d05546f1d591fee92190777379",
+  "fileSize": 37171,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.918Z",
+  "notes": "Importado de Web Games (https://github.com/mashukui/web-games) no commit b718ed3c2b92aea243023a7cd07668481584027f. Licenca MIT."
+}

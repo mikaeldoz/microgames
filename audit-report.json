@@ -1,0 +1,3475 @@
+{
+  "generatedAt": "2026-12-30T19:05:59.988Z",
+  "summary": {
+    "total": 137,
+    "approved": 106,
+    "rejected": 0,
+    "needsReview": 31,
+    "notFound": 0
+  },
+  "results": [
+    {
+      "id": "ext-2048",
+      "name": "2048",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "2048",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 24020,
+      "lines": 602,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/2048.html"
+    },
+    {
+      "id": "ext-8bit-quest",
+      "name": "8-Bit Quest",
+      "category": "arcade-adventure",
+      "repo": "90s",
+      "slug": "8bit-quest",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14666,
+      "lines": 433,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/8bit-quest.html"
+    },
+    {
+      "id": "ext-apex-predator",
+      "name": "Apex Predator",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "apex-predator",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 16783,
+      "lines": 421,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/apex-predator.html"
+    },
+    {
+      "id": "ext-arcade-classic",
+      "name": "Arcade Classic",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "arcade-classic",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 21084,
+      "lines": 663,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/arcade-classic.html"
+    },
+    {
+      "id": "ext-arcade-fever",
+      "name": "Arcade Fever",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "arcade-fever",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 22792,
+      "lines": 681,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/arcade-fever.html"
+    },
+    {
+      "id": "ext-orbit-shatter",
+      "name": "Orbit Shatter",
+      "category": "physics-skill",
+      "repo": "90s",
+      "slug": "asteroids",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 29078,
+      "lines": 637,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/asteroids.html"
+    },
+    {
+      "id": "ext-aurora-burst",
+      "name": "Aurora Burst",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "aurora-burst",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11767,
+      "lines": 322,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/aurora-burst.html"
+    },
+    {
+      "id": "ext-aurora-dance",
+      "name": "Aurora Dance",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "aurora-dance",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13215,
+      "lines": 333,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/aurora-dance.html"
+    },
+    {
+      "id": "ext-binary-blast",
+      "name": "Binary Blast",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "binary-blast",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12355,
+      "lines": 396,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/binary-blast.html"
+    },
+    {
+      "id": "ext-block-squad",
+      "name": "Block Squad",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "block-squad",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13736,
+      "lines": 361,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/block-squad.html"
+    },
+    {
+      "id": "ext-bounce-palace",
+      "name": "Bounce Palace",
+      "category": "physics-skill",
+      "repo": "90s",
+      "slug": "bounce-palace",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12177,
+      "lines": 330,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/bounce-palace.html"
+    },
+    {
+      "id": "ext-brick-break",
+      "name": "Brick Break",
+      "category": "physics-skill",
+      "repo": "90s",
+      "slug": "breakout",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 26657,
+      "lines": 522,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/breakout.html"
+    },
+    {
+      "id": "ext-brick-blaster",
+      "name": "Brick Blaster",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "brick-blaster",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 23587,
+      "lines": 477,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/brick-blaster.html"
+    },
+    {
+      "id": "ext-bullet-hell",
+      "name": "Bullet Hell",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "bullet-hell",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 27827,
+      "lines": 736,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/bullet-hell.html"
+    },
+    {
+      "id": "ext-cartridge-dash",
+      "name": "Cartridge Dash",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "cartridge-dash",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13161,
+      "lines": 386,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/cartridge-dash.html"
+    },
+    {
+      "id": "ext-cassette-quest",
+      "name": "Cassette Quest",
+      "category": "arcade-adventure",
+      "repo": "90s",
+      "slug": "cassette-quest",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13449,
+      "lines": 409,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/cassette-quest.html"
+    },
+    {
+      "id": "ext-chain-reaction",
+      "name": "Chain Reaction",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "chain-reaction",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12111,
+      "lines": 390,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/chain-reaction.html"
+    },
+    {
+      "id": "ext-chiptune-battle",
+      "name": "Chiptune Battle",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "chip-tune-battle",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14476,
+      "lines": 438,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/chip-tune-battle.html"
+    },
+    {
+      "id": "ext-chrono-jump",
+      "name": "Chrono Jump",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "chrono-jump",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 15857,
+      "lines": 403,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/chrono-jump.html"
+    },
+    {
+      "id": "ext-cipher-crack",
+      "name": "Cipher Crack",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "cipher-crack",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12922,
+      "lines": 394,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/cipher-crack.html"
+    },
+    {
+      "id": "ext-code-runner",
+      "name": "Code Runner",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "code-runner",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12023,
+      "lines": 377,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/code-runner.html"
+    },
+    {
+      "id": "ext-color-match",
+      "name": "Color Match",
+      "category": "sort-color",
+      "repo": "90s",
+      "slug": "color-match",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 26549,
+      "lines": 650,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/color-match.html"
+    },
+    {
+      "id": "ext-combo-master",
+      "name": "Combo Master",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "combo-master",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11698,
+      "lines": 380,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/combo-master.html"
+    },
+    {
+      "id": "ext-crystal-dash",
+      "name": "Crystal Dash",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "crystal-dash",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11154,
+      "lines": 304,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/crystal-dash.html"
+    },
+    {
+      "id": "ext-crystal-fusion",
+      "name": "Crystal Fusion",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "crystal-fusion",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12972,
+      "lines": 346,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/crystal-fusion.html"
+    },
+    {
+      "id": "ext-cyber-breach",
+      "name": "Cyber Breach",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "cyber-breach",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12877,
+      "lines": 412,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/cyber-breach.html"
+    },
+    {
+      "id": "ext-cyber-rush",
+      "name": "Cyber Rush",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "cyber-rush",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14076,
+      "lines": 381,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/cyber-rush.html"
+    },
+    {
+      "id": "ext-data-surge",
+      "name": "Data Surge",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "data-surge",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13406,
+      "lines": 423,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/data-surge.html"
+    },
+    {
+      "id": "ext-digital-maze",
+      "name": "Digital Maze",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "digital-maze",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12123,
+      "lines": 385,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/digital-maze.html"
+    },
+    {
+      "id": "ext-earth-digger",
+      "name": "Earth Digger",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "earth-digger",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12770,
+      "lines": 411,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/earth-digger.html"
+    },
+    {
+      "id": "ext-earthquake-survival",
+      "name": "Earthquake Survival",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "earthquake-survival",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11704,
+      "lines": 308,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/earthquake-survival.html"
+    },
+    {
+      "id": "ext-echo-sync",
+      "name": "Echo Sync",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "echo-sync",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10073,
+      "lines": 274,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/echo-sync.html"
+    },
+    {
+      "id": "ext-eclipse-runner",
+      "name": "Eclipse Runner",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "eclipse-runner",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13496,
+      "lines": 372,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/eclipse-runner.html"
+    },
+    {
+      "id": "ext-fast-reflex",
+      "name": "Fast Reflex",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "fast-reflex",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10450,
+      "lines": 333,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/fast-reflex.html"
+    },
+    {
+      "id": "ext-flow-state",
+      "name": "Flow State",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "flow-state",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12439,
+      "lines": 327,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/flow-state.html"
+    },
+    {
+      "id": "ext-forest-guardian",
+      "name": "Forest Guardian",
+      "category": "arcade-adventure",
+      "repo": "90s",
+      "slug": "forest-guardian",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13235,
+      "lines": 424,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/forest-guardian.html"
+    },
+    {
+      "id": "ext-frost-maze",
+      "name": "Frost Maze",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "frost-maze",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 8638,
+      "lines": 241,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/frost-maze.html"
+    },
+    {
+      "id": "ext-gravity-ball",
+      "name": "Gravity Ball",
+      "category": "physics-skill",
+      "repo": "90s",
+      "slug": "gravity-ball",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12560,
+      "lines": 337,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/gravity-ball.html"
+    },
+    {
+      "id": "ext-hanoi",
+      "name": "Tower of Hanoi",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "hanoi",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 22367,
+      "lines": 575,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/hanoi.html"
+    },
+    {
+      "id": "ext-hexagon-defense",
+      "name": "Hexagon Defense",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "hexagon-defense",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12596,
+      "lines": 346,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/hexagon-defense.html"
+    },
+    {
+      "id": "ext-inferno-dash",
+      "name": "Inferno Dash",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "inferno-dash",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10595,
+      "lines": 277,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/inferno-dash.html"
+    },
+    {
+      "id": "ext-infinity-burst",
+      "name": "Infinity Burst",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "infinity-burst",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10781,
+      "lines": 309,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/infinity-burst.html"
+    },
+    {
+      "id": "ext-jump-quest",
+      "name": "Jump Quest",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "jump-quest",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12255,
+      "lines": 328,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/jump-quest.html"
+    },
+    {
+      "id": "ext-laser-defender",
+      "name": "Laser Defender",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "laser-defender",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12785,
+      "lines": 351,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/laser-defender.html"
+    },
+    {
+      "id": "ext-laser-grid",
+      "name": "Laser Grid",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "laser-grid",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12764,
+      "lines": 347,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/laser-grid.html"
+    },
+    {
+      "id": "ext-lightning-strike",
+      "name": "Lightning Strike",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "lightning-strike",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11604,
+      "lines": 297,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/lightning-strike.html"
+    },
+    {
+      "id": "ext-logic-gate",
+      "name": "Logic Gate",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "logic-gate",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14938,
+      "lines": 439,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/logic-gate.html"
+    },
+    {
+      "id": "ext-marble-run",
+      "name": "Marble Run",
+      "category": "physics-skill",
+      "repo": "90s",
+      "slug": "marble-run",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10540,
+      "lines": 295,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/marble-run.html"
+    },
+    {
+      "id": "ext-math-marathon",
+      "name": "Math Marathon",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "math-marathon",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10880,
+      "lines": 342,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/math-marathon.html"
+    },
+    {
+      "id": "ext-matrix-trace",
+      "name": "Matrix Trace",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "matrix-trace",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 15632,
+      "lines": 411,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/matrix-trace.html"
+    },
+    {
+      "id": "ext-memory",
+      "name": "Memory Sequence",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "memory",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 22626,
+      "lines": 577,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/memory.html"
+    },
+    {
+      "id": "ext-meteor-strike",
+      "name": "Meteor Strike",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "meteor-strike",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11585,
+      "lines": 300,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/meteor-strike.html"
+    },
+    {
+      "id": "ext-minesweeper",
+      "name": "Minefield Logic",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "minesweeper",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 30242,
+      "lines": 721,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/minesweeper.html"
+    },
+    {
+      "id": "ext-minimalist-zen",
+      "name": "Minimalist Zen",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "minimalist-zen",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 8792,
+      "lines": 295,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/minimalist-zen.html"
+    },
+    {
+      "id": "ext-nature-collector",
+      "name": "Nature Collector",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "nature-collector",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12689,
+      "lines": 408,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/nature-collector.html"
+    },
+    {
+      "id": "ext-nebula-collector",
+      "name": "Nebula Collector",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "nebula-collector",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 17743,
+      "lines": 443,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/nebula-collector.html"
+    },
+    {
+      "id": "ext-neon-portal",
+      "name": "Neon Portal",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "neon-portal",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 9463,
+      "lines": 273,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/neon-portal.html"
+    },
+    {
+      "id": "ext-neon-surge",
+      "name": "Neon Surge",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "neon-surge",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12912,
+      "lines": 359,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/neon-surge.html"
+    },
+    {
+      "id": "ext-nexus-blocks",
+      "name": "Nexus Blocks",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "nexus-blocks",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14826,
+      "lines": 402,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/nexus-blocks.html"
+    },
+    {
+      "id": "ext-nexus-painter",
+      "name": "Nexus Painter",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "nexus-painter",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11759,
+      "lines": 328,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/nexus-painter.html"
+    },
+    {
+      "id": "ext-nova-strike",
+      "name": "Nova Strike",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "nova-strike",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13010,
+      "lines": 369,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/nova-strike.html"
+    },
+    {
+      "id": "ext-ocean-explorer",
+      "name": "Ocean Explorer",
+      "category": "mini-simulation",
+      "repo": "90s",
+      "slug": "ocean-explorer",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12339,
+      "lines": 397,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/ocean-explorer.html"
+    },
+    {
+      "id": "ext-orbit-defender",
+      "name": "Orbit Defender",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "orbit-defender",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12750,
+      "lines": 349,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/orbit-defender.html"
+    },
+    {
+      "id": "ext-phantom-path",
+      "name": "Phantom Path",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "phantom-path",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 17069,
+      "lines": 434,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/phantom-path.html"
+    },
+    {
+      "id": "ext-paddle-rally",
+      "name": "Paddle Rally",
+      "category": "physics-skill",
+      "repo": "90s",
+      "slug": "ping-pong-2p",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 9535,
+      "lines": 261,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/ping-pong-2p.html"
+    },
+    {
+      "id": "ext-pixel-blast",
+      "name": "Pixel Blast",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "pixel-blast",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14132,
+      "lines": 380,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/pixel-blast.html"
+    },
+    {
+      "id": "ext-pixel-painter",
+      "name": "Pixel Painter",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "pixel-painter",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 8405,
+      "lines": 239,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/pixel-painter.html"
+    },
+    {
+      "id": "ext-pixel-perfect",
+      "name": "Pixel Perfect",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "pixel-perfect",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10142,
+      "lines": 319,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/pixel-perfect.html"
+    },
+    {
+      "id": "ext-plasma-collector",
+      "name": "Plasma Collector",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "plasma-collector",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12286,
+      "lines": 335,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/plasma-collector.html"
+    },
+    {
+      "id": "ext-prism-match",
+      "name": "Prism Match",
+      "category": "sort-color",
+      "repo": "90s",
+      "slug": "prism-match",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13608,
+      "lines": 355,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/prism-match.html"
+    },
+    {
+      "id": "ext-pulse-beat",
+      "name": "Pulse Beat",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "pulse-beat",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12169,
+      "lines": 337,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/pulse-beat.html"
+    },
+    {
+      "id": "ext-pulse-runner",
+      "name": "Pulse Runner",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "pulse-runner",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10761,
+      "lines": 296,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/pulse-runner.html"
+    },
+    {
+      "id": "ext-puzzle-match",
+      "name": "Puzzle Match",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "puzzle-match",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 9550,
+      "lines": 279,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/puzzle-match.html"
+    },
+    {
+      "id": "ext-quake-runner",
+      "name": "Quake Runner",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "quake-runner",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11519,
+      "lines": 302,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/quake-runner.html"
+    },
+    {
+      "id": "ext-quantum-sync",
+      "name": "Quantum Sync",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "quantum-sync",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11881,
+      "lines": 324,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/quantum-sync.html"
+    },
+    {
+      "id": "ext-quick-tap",
+      "name": "Quick Tap",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "quick-tap",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 8751,
+      "lines": 249,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/quick-tap.html"
+    },
+    {
+      "id": "ext-resonance-grid",
+      "name": "Resonance Grid",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "resonance-grid",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 16622,
+      "lines": 429,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/resonance-grid.html"
+    },
+    {
+      "id": "ext-retro-racer",
+      "name": "Retro Racer",
+      "category": "racing-movement",
+      "repo": "90s",
+      "slug": "retro-racer",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11337,
+      "lines": 341,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/retro-racer.html"
+    },
+    {
+      "id": "ext-rhythm-master",
+      "name": "Rhythm Master",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "rhythm-master",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12707,
+      "lines": 405,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/rhythm-master.html"
+    },
+    {
+      "id": "ext-rhythm-tap",
+      "name": "Rhythm Tap",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "rhythm-tap",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10689,
+      "lines": 308,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/rhythm-tap.html"
+    },
+    {
+      "id": "ext-riddle-realm",
+      "name": "Riddle Realm",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "riddle-realm",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 13253,
+      "lines": 403,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/riddle-realm.html"
+    },
+    {
+      "id": "ext-rotator",
+      "name": "Rotator",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "rotator",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10001,
+      "lines": 276,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/rotator.html"
+    },
+    {
+      "id": "ext-sequence-solver",
+      "name": "Sequence Solver",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "sequence-solver",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12526,
+      "lines": 352,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/sequence-solver.html"
+    },
+    {
+      "id": "ext-shadow-dash",
+      "name": "Shadow Dash",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "shadow-dash",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12517,
+      "lines": 344,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/shadow-dash.html"
+    },
+    {
+      "id": "ext-pattern-echo",
+      "name": "Pattern Echo",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "simon",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 23292,
+      "lines": 595,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/simon.html"
+    },
+    {
+      "id": "ext-sky-flyer",
+      "name": "Sky Flyer",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "sky-flyer",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 12125,
+      "lines": 409,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/sky-flyer.html"
+    },
+    {
+      "id": "ext-snake",
+      "name": "Snake",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "snake",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 28025,
+      "lines": 614,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/snake.html"
+    },
+    {
+      "id": "ext-crate-shift",
+      "name": "Crate Shift",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "sokoban",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 24002,
+      "lines": 606,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/sokoban.html"
+    },
+    {
+      "id": "ext-solar-flare",
+      "name": "Solar Flare",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "solar-flare",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 15881,
+      "lines": 399,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/solar-flare.html"
+    },
+    {
+      "id": "ext-space-maze",
+      "name": "Space Maze",
+      "category": "puzzle",
+      "repo": "90s",
+      "slug": "space-maze",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10270,
+      "lines": 288,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/space-maze.html"
+    },
+    {
+      "id": "ext-spectrum-runner",
+      "name": "Spectrum Runner",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "spectrum-runner",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 15453,
+      "lines": 419,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/spectrum-runner.html"
+    },
+    {
+      "id": "ext-surge-defender",
+      "name": "Surge Defender",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "surge-defender",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 14031,
+      "lines": 367,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/surge-defender.html"
+    },
+    {
+      "id": "ext-synth-wave",
+      "name": "Synth Wave",
+      "category": "rhythm-music",
+      "repo": "90s",
+      "slug": "synth-wave",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 15066,
+      "lines": 403,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/synth-wave.html"
+    },
+    {
+      "id": "ext-tempest-surge",
+      "name": "Tempest Surge",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "tempest-surge",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10095,
+      "lines": 264,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/tempest-surge.html"
+    },
+    {
+      "id": "ext-tidal-wave",
+      "name": "Tidal Wave",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "tidal-wave",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10611,
+      "lines": 278,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/tidal-wave.html"
+    },
+    {
+      "id": "ext-time-racer",
+      "name": "Time Racer",
+      "category": "racing-movement",
+      "repo": "90s",
+      "slug": "time-racer",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 9475,
+      "lines": 266,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/time-racer.html"
+    },
+    {
+      "id": "ext-titan-clash",
+      "name": "Titan Clash",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "titan-clash",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 15195,
+      "lines": 404,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/titan-clash.html"
+    },
+    {
+      "id": "ext-tornado-vortex",
+      "name": "Tornado Vortex",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "tornado-vortex",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10264,
+      "lines": 283,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/tornado-vortex.html"
+    },
+    {
+      "id": "ext-tsunami-escape",
+      "name": "Tsunami Escape",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "tsunami-escape",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11085,
+      "lines": 285,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/tsunami-escape.html"
+    },
+    {
+      "id": "ext-vaporwave-escape",
+      "name": "Vaporwave Escape",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "vaporwave-escape",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 29184,
+      "lines": 703,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/vaporwave-escape.html"
+    },
+    {
+      "id": "ext-velocity-zero",
+      "name": "Velocity Zero",
+      "category": "racing-movement",
+      "repo": "90s",
+      "slug": "velocity-zero",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 16741,
+      "lines": 414,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/velocity-zero.html"
+    },
+    {
+      "id": "ext-void-collector",
+      "name": "Void Collector",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "void-collector",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11755,
+      "lines": 293,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/void-collector.html"
+    },
+    {
+      "id": "ext-void-escape",
+      "name": "Void Escape",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "void-escape",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 17159,
+      "lines": 430,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/void-escape.html"
+    },
+    {
+      "id": "ext-void-jumper",
+      "name": "Void Jumper",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "void-jumper",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 10203,
+      "lines": 279,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/void-jumper.html"
+    },
+    {
+      "id": "ext-volcanic-eruption",
+      "name": "Volcanic Eruption",
+      "category": "satisfying-visual",
+      "repo": "90s",
+      "slug": "volcanic-eruption",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 11516,
+      "lines": 295,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/volcanic-eruption.html"
+    },
+    {
+      "id": "ext-mole-tap",
+      "name": "Mole Tap",
+      "category": "arcade-reflex",
+      "repo": "90s",
+      "slug": "whack-a-mole",
+      "status": "APPROVED",
+      "reasons": [
+        "Nenhum problema detectado"
+      ],
+      "externalRefs": [],
+      "issues": [],
+      "size": 23178,
+      "lines": 604,
+      "file": "/home/mikaeldo/game-sources/90s-games/games/whack-a-mole.html"
+    },
+    {
+      "id": "ext-flutter-flight",
+      "name": "Flutter Flight",
+      "category": "arcade-reflex",
+      "repo": "web",
+      "slug": "ant-flap",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/ant-flap/, css:https://mashukui.github.io/web-games/ant-flap/, css:https://mashukui.github.io/web-games/ant-flap/?lang=zh, css:https://mashukui.github.io/web-games/ant-flap/?lang=es, css:https://mashukui.github.io/web-games/ant-flap/?lang=pt, css:https://mashukui.github.io/web-games/ant-flap/?lang=fr, css:https://mashukui.github.io/web-games/ant-flap/?lang=de, css:https://mashukui.github.io/web-games/ant-flap/?lang=ja, css:https://mashukui.github.io/web-games/ant-flap/?lang=ko, css:https://mashukui.github.io/web-games/ant-flap/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-flap/"
+        }
+      ],
+      "issues": [],
+      "size": 22621,
+      "lines": 635,
+      "file": "/home/mikaeldo/game-sources/web-games/ant-flap/index.html"
+    },
+    {
+      "id": "ext-ant-hop",
+      "name": "Ant Hop",
+      "category": "arcade-reflex",
+      "repo": "web",
+      "slug": "ant-jump",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/ant-jump/, css:https://mashukui.github.io/web-games/ant-jump/, css:https://mashukui.github.io/web-games/ant-jump/?lang=zh, css:https://mashukui.github.io/web-games/ant-jump/?lang=es, css:https://mashukui.github.io/web-games/ant-jump/?lang=pt, css:https://mashukui.github.io/web-games/ant-jump/?lang=fr, css:https://mashukui.github.io/web-games/ant-jump/?lang=de, css:https://mashukui.github.io/web-games/ant-jump/?lang=ja, css:https://mashukui.github.io/web-games/ant-jump/?lang=ko, css:https://mashukui.github.io/web-games/ant-jump/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/ant-jump/"
+        }
+      ],
+      "issues": [],
+      "size": 26446,
+      "lines": 662,
+      "file": "/home/mikaeldo/game-sources/web-games/ant-jump/index.html"
+    },
+    {
+      "id": "ext-block-drop",
+      "name": "Block Drop",
+      "category": "satisfying-visual",
+      "repo": "web",
+      "slug": "block-drop",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/block-drop/, css:https://mashukui.github.io/web-games/block-drop/, css:https://mashukui.github.io/web-games/block-drop/?lang=zh, css:https://mashukui.github.io/web-games/block-drop/?lang=es, css:https://mashukui.github.io/web-games/block-drop/?lang=pt, css:https://mashukui.github.io/web-games/block-drop/?lang=fr, css:https://mashukui.github.io/web-games/block-drop/?lang=de, css:https://mashukui.github.io/web-games/block-drop/?lang=ja, css:https://mashukui.github.io/web-games/block-drop/?lang=ko, css:https://mashukui.github.io/web-games/block-drop/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/block-drop/"
+        }
+      ],
+      "issues": [],
+      "size": 28450,
+      "lines": 715,
+      "file": "/home/mikaeldo/game-sources/web-games/block-drop/index.html"
+    },
+    {
+      "id": "ext-stack-tower",
+      "name": "Stack Tower",
+      "category": "satisfying-visual",
+      "repo": "web",
+      "slug": "stack-tower",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/stack-tower/, css:https://mashukui.github.io/web-games/stack-tower/, css:https://mashukui.github.io/web-games/stack-tower/?lang=zh, css:https://mashukui.github.io/web-games/stack-tower/?lang=es, css:https://mashukui.github.io/web-games/stack-tower/?lang=pt, css:https://mashukui.github.io/web-games/stack-tower/?lang=fr, css:https://mashukui.github.io/web-games/stack-tower/?lang=de, css:https://mashukui.github.io/web-games/stack-tower/?lang=ja, css:https://mashukui.github.io/web-games/stack-tower/?lang=ko, css:https://mashukui.github.io/web-games/stack-tower/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/stack-tower/"
+        }
+      ],
+      "issues": [],
+      "size": 21697,
+      "lines": 530,
+      "file": "/home/mikaeldo/game-sources/web-games/stack-tower/index.html"
+    },
+    {
+      "id": "ext-three-in-a-row",
+      "name": "Three in a Row",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "tic-tac-toe",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/tic-tac-toe/, css:https://mashukui.github.io/web-games/tic-tac-toe/, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=zh, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=es, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=pt, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=fr, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=de, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=ja, css:https://mashukui.github.io/web-games/tic-tac-toe/?lang=ko, css:https://mashukui.github.io/web-games/tic-tac-toe/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/tic-tac-toe/"
+        }
+      ],
+      "issues": [],
+      "size": 19229,
+      "lines": 489,
+      "file": "/home/mikaeldo/game-sources/web-games/tic-tac-toe/index.html"
+    },
+    {
+      "id": "ext-four-in-a-row",
+      "name": "Four in a Row",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "connect-four",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/connect-four/, css:https://mashukui.github.io/web-games/connect-four/, css:https://mashukui.github.io/web-games/connect-four/?lang=zh, css:https://mashukui.github.io/web-games/connect-four/?lang=es, css:https://mashukui.github.io/web-games/connect-four/?lang=pt, css:https://mashukui.github.io/web-games/connect-four/?lang=fr, css:https://mashukui.github.io/web-games/connect-four/?lang=de, css:https://mashukui.github.io/web-games/connect-four/?lang=ja, css:https://mashukui.github.io/web-games/connect-four/?lang=ko, css:https://mashukui.github.io/web-games/connect-four/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/connect-four/"
+        }
+      ],
+      "issues": [],
+      "size": 21602,
+      "lines": 538,
+      "file": "/home/mikaeldo/game-sources/web-games/connect-four/index.html"
+    },
+    {
+      "id": "ext-memory-match",
+      "name": "Memory Match",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "memory-match",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/memory-match/, css:https://mashukui.github.io/web-games/memory-match/, css:https://mashukui.github.io/web-games/memory-match/?lang=zh, css:https://mashukui.github.io/web-games/memory-match/?lang=es, css:https://mashukui.github.io/web-games/memory-match/?lang=pt, css:https://mashukui.github.io/web-games/memory-match/?lang=fr, css:https://mashukui.github.io/web-games/memory-match/?lang=de, css:https://mashukui.github.io/web-games/memory-match/?lang=ja, css:https://mashukui.github.io/web-games/memory-match/?lang=ko, css:https://mashukui.github.io/web-games/memory-match/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/memory-match/"
+        }
+      ],
+      "issues": [],
+      "size": 20425,
+      "lines": 477,
+      "file": "/home/mikaeldo/game-sources/web-games/memory-match/index.html"
+    },
+    {
+      "id": "ext-star-defender",
+      "name": "Star Defender",
+      "category": "arcade-reflex",
+      "repo": "web",
+      "slug": "star-defender",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/star-defender/, css:https://mashukui.github.io/web-games/star-defender/, css:https://mashukui.github.io/web-games/star-defender/?lang=zh, css:https://mashukui.github.io/web-games/star-defender/?lang=es, css:https://mashukui.github.io/web-games/star-defender/?lang=pt, css:https://mashukui.github.io/web-games/star-defender/?lang=fr, css:https://mashukui.github.io/web-games/star-defender/?lang=de, css:https://mashukui.github.io/web-games/star-defender/?lang=ja, css:https://mashukui.github.io/web-games/star-defender/?lang=ko, css:https://mashukui.github.io/web-games/star-defender/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/star-defender/"
+        }
+      ],
+      "issues": [],
+      "size": 25083,
+      "lines": 628,
+      "file": "/home/mikaeldo/game-sources/web-games/star-defender/index.html"
+    },
+    {
+      "id": "ext-desert-dash",
+      "name": "Desert Dash",
+      "category": "arcade-reflex",
+      "repo": "web",
+      "slug": "dino-run",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/dino-run/, css:https://mashukui.github.io/web-games/dino-run/, css:https://mashukui.github.io/web-games/dino-run/?lang=zh, css:https://mashukui.github.io/web-games/dino-run/?lang=es, css:https://mashukui.github.io/web-games/dino-run/?lang=pt, css:https://mashukui.github.io/web-games/dino-run/?lang=fr, css:https://mashukui.github.io/web-games/dino-run/?lang=de, css:https://mashukui.github.io/web-games/dino-run/?lang=ja, css:https://mashukui.github.io/web-games/dino-run/?lang=ko, css:https://mashukui.github.io/web-games/dino-run/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/dino-run/"
+        }
+      ],
+      "issues": [],
+      "size": 25828,
+      "lines": 623,
+      "file": "/home/mikaeldo/game-sources/web-games/dino-run/index.html"
+    },
+    {
+      "id": "ext-rhythm-tiles",
+      "name": "Rhythm Tiles",
+      "category": "rhythm-music",
+      "repo": "web",
+      "slug": "piano-tap",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/piano-tap/, css:https://mashukui.github.io/web-games/piano-tap/, css:https://mashukui.github.io/web-games/piano-tap/?lang=zh, css:https://mashukui.github.io/web-games/piano-tap/?lang=es, css:https://mashukui.github.io/web-games/piano-tap/?lang=pt, css:https://mashukui.github.io/web-games/piano-tap/?lang=fr, css:https://mashukui.github.io/web-games/piano-tap/?lang=de, css:https://mashukui.github.io/web-games/piano-tap/?lang=ja, css:https://mashukui.github.io/web-games/piano-tap/?lang=ko, css:https://mashukui.github.io/web-games/piano-tap/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/piano-tap/"
+        }
+      ],
+      "issues": [],
+      "size": 18513,
+      "lines": 419,
+      "file": "/home/mikaeldo/game-sources/web-games/piano-tap/index.html"
+    },
+    {
+      "id": "ext-street-crossing",
+      "name": "Street Crossing",
+      "category": "arcade-reflex",
+      "repo": "web",
+      "slug": "cross-road",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/cross-road/, css:https://mashukui.github.io/web-games/cross-road/, css:https://mashukui.github.io/web-games/cross-road/?lang=zh, css:https://mashukui.github.io/web-games/cross-road/?lang=es, css:https://mashukui.github.io/web-games/cross-road/?lang=pt, css:https://mashukui.github.io/web-games/cross-road/?lang=fr, css:https://mashukui.github.io/web-games/cross-road/?lang=de, css:https://mashukui.github.io/web-games/cross-road/?lang=ja, css:https://mashukui.github.io/web-games/cross-road/?lang=ko, css:https://mashukui.github.io/web-games/cross-road/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/cross-road/"
+        }
+      ],
+      "issues": [],
+      "size": 26672,
+      "lines": 600,
+      "file": "/home/mikaeldo/game-sources/web-games/cross-road/index.html"
+    },
+    {
+      "id": "ext-slide-puzzle",
+      "name": "Slide Puzzle",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "slide-puzzle",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/slide-puzzle/, css:https://mashukui.github.io/web-games/slide-puzzle/, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=zh, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=es, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=pt, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=fr, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=de, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=ja, css:https://mashukui.github.io/web-games/slide-puzzle/?lang=ko, css:https://mashukui.github.io/web-games/slide-puzzle/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slide-puzzle/"
+        }
+      ],
+      "issues": [],
+      "size": 21195,
+      "lines": 491,
+      "file": "/home/mikaeldo/game-sources/web-games/slide-puzzle/index.html"
+    },
+    {
+      "id": "ext-fruit-swipe",
+      "name": "Fruit Swipe",
+      "category": "satisfying-visual",
+      "repo": "web",
+      "slug": "fruit-slice",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/fruit-slice/, css:https://mashukui.github.io/web-games/fruit-slice/, css:https://mashukui.github.io/web-games/fruit-slice/?lang=zh, css:https://mashukui.github.io/web-games/fruit-slice/?lang=es, css:https://mashukui.github.io/web-games/fruit-slice/?lang=pt, css:https://mashukui.github.io/web-games/fruit-slice/?lang=fr, css:https://mashukui.github.io/web-games/fruit-slice/?lang=de, css:https://mashukui.github.io/web-games/fruit-slice/?lang=ja, css:https://mashukui.github.io/web-games/fruit-slice/?lang=ko, css:https://mashukui.github.io/web-games/fruit-slice/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/fruit-slice/"
+        }
+      ],
+      "issues": [],
+      "size": 24882,
+      "lines": 584,
+      "file": "/home/mikaeldo/game-sources/web-games/fruit-slice/index.html"
+    },
+    {
+      "id": "ext-bubble-shooter",
+      "name": "Bubble Shooter",
+      "category": "sort-color",
+      "repo": "web",
+      "slug": "bubble-shooter",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/bubble-shooter/, css:https://mashukui.github.io/web-games/bubble-shooter/, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=zh, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=es, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=pt, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=fr, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=de, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=ja, css:https://mashukui.github.io/web-games/bubble-shooter/?lang=ko, css:https://mashukui.github.io/web-games/bubble-shooter/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bubble-shooter/"
+        }
+      ],
+      "issues": [],
+      "size": 25494,
+      "lines": 630,
+      "file": "/home/mikaeldo/game-sources/web-games/bubble-shooter/index.html"
+    },
+    {
+      "id": "ext-sudoku",
+      "name": "Sudoku",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "sudoku",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/sudoku/, css:https://mashukui.github.io/web-games/sudoku/, css:https://mashukui.github.io/web-games/sudoku/?lang=zh, css:https://mashukui.github.io/web-games/sudoku/?lang=es, css:https://mashukui.github.io/web-games/sudoku/?lang=pt, css:https://mashukui.github.io/web-games/sudoku/?lang=fr, css:https://mashukui.github.io/web-games/sudoku/?lang=de, css:https://mashukui.github.io/web-games/sudoku/?lang=ja, css:https://mashukui.github.io/web-games/sudoku/?lang=ko, css:https://mashukui.github.io/web-games/sudoku/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/sudoku/"
+        }
+      ],
+      "issues": [],
+      "size": 26455,
+      "lines": 609,
+      "file": "/home/mikaeldo/game-sources/web-games/sudoku/index.html"
+    },
+    {
+      "id": "ext-merge-drop",
+      "name": "Merge Drop",
+      "category": "satisfying-visual",
+      "repo": "web",
+      "slug": "merge-drop",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/merge-drop/, css:https://mashukui.github.io/web-games/merge-drop/, css:https://mashukui.github.io/web-games/merge-drop/?lang=zh, css:https://mashukui.github.io/web-games/merge-drop/?lang=es, css:https://mashukui.github.io/web-games/merge-drop/?lang=pt, css:https://mashukui.github.io/web-games/merge-drop/?lang=fr, css:https://mashukui.github.io/web-games/merge-drop/?lang=de, css:https://mashukui.github.io/web-games/merge-drop/?lang=ja, css:https://mashukui.github.io/web-games/merge-drop/?lang=ko, css:https://mashukui.github.io/web-games/merge-drop/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/merge-drop/"
+        }
+      ],
+      "issues": [],
+      "size": 25253,
+      "lines": 576,
+      "file": "/home/mikaeldo/game-sources/web-games/merge-drop/index.html"
+    },
+    {
+      "id": "ext-water-sort",
+      "name": "Water Sort",
+      "category": "sort-color",
+      "repo": "web",
+      "slug": "water-sort",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/water-sort/, css:https://mashukui.github.io/web-games/water-sort/, css:https://mashukui.github.io/web-games/water-sort/?lang=zh, css:https://mashukui.github.io/web-games/water-sort/?lang=es, css:https://mashukui.github.io/web-games/water-sort/?lang=pt, css:https://mashukui.github.io/web-games/water-sort/?lang=fr, css:https://mashukui.github.io/web-games/water-sort/?lang=de, css:https://mashukui.github.io/web-games/water-sort/?lang=ja, css:https://mashukui.github.io/web-games/water-sort/?lang=ko, css:https://mashukui.github.io/web-games/water-sort/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/water-sort/"
+        }
+      ],
+      "issues": [],
+      "size": 27111,
+      "lines": 633,
+      "file": "/home/mikaeldo/game-sources/web-games/water-sort/index.html"
+    },
+    {
+      "id": "ext-slingshot",
+      "name": "Slingshot",
+      "category": "physics-skill",
+      "repo": "web",
+      "slug": "slingshot",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/slingshot/, css:https://mashukui.github.io/web-games/slingshot/, css:https://mashukui.github.io/web-games/slingshot/?lang=zh, css:https://mashukui.github.io/web-games/slingshot/?lang=es, css:https://mashukui.github.io/web-games/slingshot/?lang=pt, css:https://mashukui.github.io/web-games/slingshot/?lang=fr, css:https://mashukui.github.io/web-games/slingshot/?lang=de, css:https://mashukui.github.io/web-games/slingshot/?lang=ja, css:https://mashukui.github.io/web-games/slingshot/?lang=ko, css:https://mashukui.github.io/web-games/slingshot/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/slingshot/"
+        }
+      ],
+      "issues": [],
+      "size": 34541,
+      "lines": 793,
+      "file": "/home/mikaeldo/game-sources/web-games/slingshot/index.html"
+    },
+    {
+      "id": "ext-helix-drop",
+      "name": "Helix Drop",
+      "category": "physics-skill",
+      "repo": "web",
+      "slug": "helix-drop",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/helix-drop/, css:https://mashukui.github.io/web-games/helix-drop/, css:https://mashukui.github.io/web-games/helix-drop/?lang=zh, css:https://mashukui.github.io/web-games/helix-drop/?lang=es, css:https://mashukui.github.io/web-games/helix-drop/?lang=pt, css:https://mashukui.github.io/web-games/helix-drop/?lang=fr, css:https://mashukui.github.io/web-games/helix-drop/?lang=de, css:https://mashukui.github.io/web-games/helix-drop/?lang=ja, css:https://mashukui.github.io/web-games/helix-drop/?lang=ko, css:https://mashukui.github.io/web-games/helix-drop/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/helix-drop/"
+        }
+      ],
+      "issues": [],
+      "size": 25724,
+      "lines": 582,
+      "file": "/home/mikaeldo/game-sources/web-games/helix-drop/index.html"
+    },
+    {
+      "id": "ext-gem-cascade",
+      "name": "Gem Cascade",
+      "category": "sort-color",
+      "repo": "web",
+      "slug": "gem-match",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/gem-match/, css:https://mashukui.github.io/web-games/gem-match/, css:https://mashukui.github.io/web-games/gem-match/?lang=zh, css:https://mashukui.github.io/web-games/gem-match/?lang=es, css:https://mashukui.github.io/web-games/gem-match/?lang=pt, css:https://mashukui.github.io/web-games/gem-match/?lang=fr, css:https://mashukui.github.io/web-games/gem-match/?lang=de, css:https://mashukui.github.io/web-games/gem-match/?lang=ja, css:https://mashukui.github.io/web-games/gem-match/?lang=ko, css:https://mashukui.github.io/web-games/gem-match/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/gem-match/"
+        }
+      ],
+      "issues": [],
+      "size": 34971,
+      "lines": 781,
+      "file": "/home/mikaeldo/game-sources/web-games/gem-match/index.html"
+    },
+    {
+      "id": "ext-air-hockey",
+      "name": "Air Hockey",
+      "category": "physics-skill",
+      "repo": "web",
+      "slug": "air-hockey",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/air-hockey/, css:https://mashukui.github.io/web-games/air-hockey/, css:https://mashukui.github.io/web-games/air-hockey/?lang=zh, css:https://mashukui.github.io/web-games/air-hockey/?lang=es, css:https://mashukui.github.io/web-games/air-hockey/?lang=pt, css:https://mashukui.github.io/web-games/air-hockey/?lang=fr, css:https://mashukui.github.io/web-games/air-hockey/?lang=de, css:https://mashukui.github.io/web-games/air-hockey/?lang=ja, css:https://mashukui.github.io/web-games/air-hockey/?lang=ko, css:https://mashukui.github.io/web-games/air-hockey/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/air-hockey/"
+        }
+      ],
+      "issues": [],
+      "size": 30211,
+      "lines": 673,
+      "file": "/home/mikaeldo/game-sources/web-games/air-hockey/index.html"
+    },
+    {
+      "id": "ext-reversi",
+      "name": "Reversi",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "reversi",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/reversi/, css:https://mashukui.github.io/web-games/reversi/, css:https://mashukui.github.io/web-games/reversi/?lang=zh, css:https://mashukui.github.io/web-games/reversi/?lang=es, css:https://mashukui.github.io/web-games/reversi/?lang=pt, css:https://mashukui.github.io/web-games/reversi/?lang=fr, css:https://mashukui.github.io/web-games/reversi/?lang=de, css:https://mashukui.github.io/web-games/reversi/?lang=ja, css:https://mashukui.github.io/web-games/reversi/?lang=ko, css:https://mashukui.github.io/web-games/reversi/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/reversi/"
+        }
+      ],
+      "issues": [],
+      "size": 31771,
+      "lines": 761,
+      "file": "/home/mikaeldo/game-sources/web-games/reversi/index.html"
+    },
+    {
+      "id": "ext-light-switch-puzzle",
+      "name": "Light Switch Puzzle",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "lights-out",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/lights-out/, css:https://mashukui.github.io/web-games/lights-out/, css:https://mashukui.github.io/web-games/lights-out/?lang=zh, css:https://mashukui.github.io/web-games/lights-out/?lang=es, css:https://mashukui.github.io/web-games/lights-out/?lang=pt, css:https://mashukui.github.io/web-games/lights-out/?lang=fr, css:https://mashukui.github.io/web-games/lights-out/?lang=de, css:https://mashukui.github.io/web-games/lights-out/?lang=ja, css:https://mashukui.github.io/web-games/lights-out/?lang=ko, css:https://mashukui.github.io/web-games/lights-out/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/lights-out/"
+        }
+      ],
+      "issues": [],
+      "size": 27367,
+      "lines": 618,
+      "file": "/home/mikaeldo/game-sources/web-games/lights-out/index.html"
+    },
+    {
+      "id": "ext-pipe-connect",
+      "name": "Pipe Connect",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "pipe-connect",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/pipe-connect/, css:https://mashukui.github.io/web-games/pipe-connect/, css:https://mashukui.github.io/web-games/pipe-connect/?lang=zh, css:https://mashukui.github.io/web-games/pipe-connect/?lang=es, css:https://mashukui.github.io/web-games/pipe-connect/?lang=pt, css:https://mashukui.github.io/web-games/pipe-connect/?lang=fr, css:https://mashukui.github.io/web-games/pipe-connect/?lang=de, css:https://mashukui.github.io/web-games/pipe-connect/?lang=ja, css:https://mashukui.github.io/web-games/pipe-connect/?lang=ko, css:https://mashukui.github.io/web-games/pipe-connect/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/pipe-connect/"
+        }
+      ],
+      "issues": [],
+      "size": 30070,
+      "lines": 726,
+      "file": "/home/mikaeldo/game-sources/web-games/pipe-connect/index.html"
+    },
+    {
+      "id": "ext-traffic-gridlock",
+      "name": "Traffic Gridlock",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "rush-hour",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/rush-hour/, css:https://mashukui.github.io/web-games/rush-hour/, css:https://mashukui.github.io/web-games/rush-hour/?lang=zh, css:https://mashukui.github.io/web-games/rush-hour/?lang=es, css:https://mashukui.github.io/web-games/rush-hour/?lang=pt, css:https://mashukui.github.io/web-games/rush-hour/?lang=fr, css:https://mashukui.github.io/web-games/rush-hour/?lang=de, css:https://mashukui.github.io/web-games/rush-hour/?lang=ja, css:https://mashukui.github.io/web-games/rush-hour/?lang=ko, css:https://mashukui.github.io/web-games/rush-hour/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/rush-hour/"
+        }
+      ],
+      "issues": [],
+      "size": 33195,
+      "lines": 840,
+      "file": "/home/mikaeldo/game-sources/web-games/rush-hour/index.html"
+    },
+    {
+      "id": "ext-mahjong-link",
+      "name": "Mahjong Link",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "mahjong-link",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/mahjong-link/, css:https://mashukui.github.io/web-games/mahjong-link/, css:https://mashukui.github.io/web-games/mahjong-link/?lang=zh, css:https://mashukui.github.io/web-games/mahjong-link/?lang=es, css:https://mashukui.github.io/web-games/mahjong-link/?lang=pt, css:https://mashukui.github.io/web-games/mahjong-link/?lang=fr, css:https://mashukui.github.io/web-games/mahjong-link/?lang=de, css:https://mashukui.github.io/web-games/mahjong-link/?lang=ja, css:https://mashukui.github.io/web-games/mahjong-link/?lang=ko, css:https://mashukui.github.io/web-games/mahjong-link/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mahjong-link/"
+        }
+      ],
+      "issues": [],
+      "size": 32168,
+      "lines": 745,
+      "file": "/home/mikaeldo/game-sources/web-games/mahjong-link/index.html"
+    },
+    {
+      "id": "ext-nonogram",
+      "name": "Nonogram",
+      "category": "puzzle",
+      "repo": "web",
+      "slug": "nonogram",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/nonogram/, css:https://mashukui.github.io/web-games/nonogram/, css:https://mashukui.github.io/web-games/nonogram/?lang=zh, css:https://mashukui.github.io/web-games/nonogram/?lang=es, css:https://mashukui.github.io/web-games/nonogram/?lang=pt, css:https://mashukui.github.io/web-games/nonogram/?lang=fr, css:https://mashukui.github.io/web-games/nonogram/?lang=de, css:https://mashukui.github.io/web-games/nonogram/?lang=ja, css:https://mashukui.github.io/web-games/nonogram/?lang=ko, css:https://mashukui.github.io/web-games/nonogram/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/nonogram/"
+        }
+      ],
+      "issues": [],
+      "size": 34012,
+      "lines": 842,
+      "file": "/home/mikaeldo/game-sources/web-games/nonogram/index.html"
+    },
+    {
+      "id": "ext-mini-golf",
+      "name": "Mini Golf",
+      "category": "physics-skill",
+      "repo": "web",
+      "slug": "mini-golf",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/mini-golf/, css:https://mashukui.github.io/web-games/mini-golf/, css:https://mashukui.github.io/web-games/mini-golf/?lang=zh, css:https://mashukui.github.io/web-games/mini-golf/?lang=es, css:https://mashukui.github.io/web-games/mini-golf/?lang=pt, css:https://mashukui.github.io/web-games/mini-golf/?lang=fr, css:https://mashukui.github.io/web-games/mini-golf/?lang=de, css:https://mashukui.github.io/web-games/mini-golf/?lang=ja, css:https://mashukui.github.io/web-games/mini-golf/?lang=ko, css:https://mashukui.github.io/web-games/mini-golf/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/mini-golf/"
+        }
+      ],
+      "issues": [],
+      "size": 37428,
+      "lines": 946,
+      "file": "/home/mikaeldo/game-sources/web-games/mini-golf/index.html"
+    },
+    {
+      "id": "ext-balloon-pop",
+      "name": "Balloon Pop",
+      "category": "satisfying-visual",
+      "repo": "web",
+      "slug": "balloon-pop",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/balloon-pop/, css:https://mashukui.github.io/web-games/balloon-pop/, css:https://mashukui.github.io/web-games/balloon-pop/?lang=zh, css:https://mashukui.github.io/web-games/balloon-pop/?lang=es, css:https://mashukui.github.io/web-games/balloon-pop/?lang=pt, css:https://mashukui.github.io/web-games/balloon-pop/?lang=fr, css:https://mashukui.github.io/web-games/balloon-pop/?lang=de, css:https://mashukui.github.io/web-games/balloon-pop/?lang=ja, css:https://mashukui.github.io/web-games/balloon-pop/?lang=ko, css:https://mashukui.github.io/web-games/balloon-pop/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/balloon-pop/"
+        }
+      ],
+      "issues": [],
+      "size": 28037,
+      "lines": 730,
+      "file": "/home/mikaeldo/game-sources/web-games/balloon-pop/index.html"
+    },
+    {
+      "id": "ext-bowling",
+      "name": "Bowling",
+      "category": "physics-skill",
+      "repo": "web",
+      "slug": "bowling",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/bowling/, css:https://mashukui.github.io/web-games/bowling/, css:https://mashukui.github.io/web-games/bowling/?lang=zh, css:https://mashukui.github.io/web-games/bowling/?lang=es, css:https://mashukui.github.io/web-games/bowling/?lang=pt, css:https://mashukui.github.io/web-games/bowling/?lang=fr, css:https://mashukui.github.io/web-games/bowling/?lang=de, css:https://mashukui.github.io/web-games/bowling/?lang=ja, css:https://mashukui.github.io/web-games/bowling/?lang=ko, css:https://mashukui.github.io/web-games/bowling/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/bowling/"
+        }
+      ],
+      "issues": [],
+      "size": 42088,
+      "lines": 1090,
+      "file": "/home/mikaeldo/game-sources/web-games/bowling/index.html"
+    },
+    {
+      "id": "ext-hoop-shot",
+      "name": "Hoop Shot",
+      "category": "physics-skill",
+      "repo": "web",
+      "slug": "hoop-shot",
+      "status": "NEEDS_REVIEW",
+      "reasons": [
+        "Referencias externas: css:https://mashukui.github.io/web-games/hoop-shot/, css:https://mashukui.github.io/web-games/hoop-shot/, css:https://mashukui.github.io/web-games/hoop-shot/?lang=zh, css:https://mashukui.github.io/web-games/hoop-shot/?lang=es, css:https://mashukui.github.io/web-games/hoop-shot/?lang=pt, css:https://mashukui.github.io/web-games/hoop-shot/?lang=fr, css:https://mashukui.github.io/web-games/hoop-shot/?lang=de, css:https://mashukui.github.io/web-games/hoop-shot/?lang=ja, css:https://mashukui.github.io/web-games/hoop-shot/?lang=ko, css:https://mashukui.github.io/web-games/hoop-shot/"
+      ],
+      "externalRefs": [
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=zh"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=es"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=pt"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=fr"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=de"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=ja"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/?lang=ko"
+        },
+        {
+          "type": "css",
+          "url": "https://mashukui.github.io/web-games/hoop-shot/"
+        }
+      ],
+      "issues": [],
+      "size": 29125,
+      "lines": 676,
+      "file": "/home/mikaeldo/game-sources/web-games/hoop-shot/index.html"
+    }
+  ]
+}

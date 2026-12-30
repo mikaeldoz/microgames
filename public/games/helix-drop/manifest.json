@@ -1,0 +1,30 @@
+{
+  "id": "ext-helix-drop",
+  "name": "Helix Drop",
+  "category": "physics-skill",
+  "categoryLabel": "Physics & skill",
+  "developer": "mashukui",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/mashukui/web-games",
+  "sourceSlug": "helix-drop",
+  "sourceCommit": "b718ed3c2b92aea243023a7cd07668481584027f",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:594a63b40fea9c9986e8f7ee4cf92be6ef8fd61391f2ff36d48b385d5b338c9e",
+  "fileSize": 25563,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.907Z",
+  "notes": "Importado de Web Games (https://github.com/mashukui/web-games) no commit b718ed3c2b92aea243023a7cd07668481584027f. Licenca MIT."
+}

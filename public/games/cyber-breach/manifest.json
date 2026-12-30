@@ -1,0 +1,30 @@
+{
+  "id": "ext-cyber-breach",
+  "name": "Cyber Breach",
+  "category": "puzzle",
+  "categoryLabel": "Puzzle & logic",
+  "developer": "prateek121",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/prateek121/90s-games",
+  "sourceSlug": "cyber-breach",
+  "sourceCommit": "96fdf68eb30404d315bcb77bde3b2585c7e9844d",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:63f5b622a0019561a9cf08ba49a9a9b24998bde4eba3ca31e88a2ad45da6fe3b",
+  "fileSize": 12877,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.869Z",
+  "notes": "Importado de 90s Games (https://github.com/prateek121/90s-games) no commit 96fdf68eb30404d315bcb77bde3b2585c7e9844d. Licenca MIT."
+}

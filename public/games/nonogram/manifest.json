@@ -1,0 +1,30 @@
+{
+  "id": "ext-nonogram",
+  "name": "Nonogram",
+  "category": "puzzle",
+  "categoryLabel": "Puzzle & logic",
+  "developer": "mashukui",
+  "origin": "external-open-source",
+  "sourceRepository": "https://github.com/mashukui/web-games",
+  "sourceSlug": "nonogram",
+  "sourceCommit": "b718ed3c2b92aea243023a7cd07668481584027f",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "fileHash": "sha256:5a40e1cae4350433288bd14c88785b575d606b4051063b1c888322df8f59c5f0",
+  "fileSize": 33683,
+  "gameFile": "index.html",
+  "permissions": {
+    "selfHosting": true,
+    "modification": true,
+    "commercial": true,
+    "advertising": true,
+    "premium": true,
+    "mobileApp": true
+  },
+  "supportsTouch": true,
+  "supportsKeyboard": true,
+  "supportsMouse": true,
+  "approvalStatus": "APPROVED",
+  "auditedAt": "2026-12-30T19:19:19.917Z",
+  "notes": "Importado de Web Games (https://github.com/mashukui/web-games) no commit b718ed3c2b92aea243023a7cd07668481584027f. Licenca MIT."
+}

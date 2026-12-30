@@ -100,6 +100,36 @@ export class OwnGameAdapter implements GameProviderAdapter {
   }
 }
 
+export class ExternalGameAdapter implements GameProviderAdapter {
+  provider = 'external' as GameProvider;
+
+  async listGames(): Promise<Game[]> {
+    const { getExternalGames } = await import('../data/externalCatalog');
+    return getExternalGames();
+  }
+
+  async getGameUrl(gameId: string): Promise<string> {
+    const { getExternalGameById } = await import('../data/externalCatalog');
+    const game = getExternalGameById(gameId);
+    if (!game || !game.assets.iframeUrl) {
+      throw new Error(`Jogo externo não encontrado ou sem URL de iframe: ${gameId}`);
+    }
+    const url = game.assets.iframeUrl;
+    if (!isOriginAllowed(new URL(url).origin)) {
+      throw new Error(`Origem não permitida na allowlist: ${url}`);
+    }
+    return url;
+  }
+
+  isSupported(game: Game): boolean {
+    return game.provider === 'external';
+  }
+
+  commercialRights() {
+    return { ads: true, premium: true, mobileApp: true };
+  }
+}
+
 /**
  * Resolve uma URL de iframe possivelmente relativa para absoluta,
  * usando a origem configurada dos jogos (VITE_GAMES_ORIGIN) ou, localmente,
@@ -151,6 +181,7 @@ export const gameAdapterRegistry = new GameAdapterRegistry();
 gameAdapterRegistry.register(new DemoGameAdapter());
 gameAdapterRegistry.register(new GameMonetizeAdapter());
 gameAdapterRegistry.register(new OwnGameAdapter());
+gameAdapterRegistry.register(new ExternalGameAdapter());
 
 export function validateIframeUrl(url: string): { ok: boolean; origin?: string; error?: string } {
   try {

@@ -1,26 +1,43 @@
 /**
- * Rota do catálogo — estrutura neutra, sem identidade visual.
- * Lista jogos próprios aprovados (hospedados por nós) e registros de demonstração
- * (metadados fictícios, sem URL de jogo). Jogos próprios são jogáveis; demonstrações são placeholders.
+ * Rota do catalogo — estrutura neutra, sem identidade visual.
+ * Lista jogos próprios aprovados (hospedados por nós), jogos externos aprovados
+ * (open source, hospedados por nós) e registros de demonstração (metadados fictícios,
+ * sem URL de jogo).
  */
 
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { demoGames, demoCategories } from '../data/demoCatalog';
 import { ownGames, ownCategories } from '../data/ownCatalog';
+import { getExternalGames } from '../data/externalCatalog';
 import type { Game, GameCategory } from '../types';
 import { metrics } from '../lib/metrics';
 
-const allCategories = [
+const externalCategories = [
+  { key: 'arcade-reflex', label: 'Arcade & Reflex' },
+  { key: 'satisfying-visual', label: 'Satisfying & Visual' },
+  { key: 'physics-skill', label: 'Física & Habilidade' },
+  { key: 'rhythm-music', label: 'Ritmo & Música' },
+  { key: 'sort-color', label: 'Cor & Classificação' },
+  { key: 'arcade-adventure', label: 'Arcade & Aventura' },
+  { key: 'racing-movement', label: 'Corrida & Movimento' },
+];
+
+const baseCategories = [
   { key: 'all', label: 'Todos' },
   ...demoCategories,
   ...ownCategories.filter((c) => !demoCategories.some((d) => d.key === c.key)),
+];
+const baseKeys = new Set(baseCategories.map((c) => c.key));
+const allCategories = [
+  ...baseCategories,
+  ...externalCategories.filter((c) => !baseKeys.has(c.key)),
 ];
 
 export function Catalog() {
   const [category, setCategory] = useState<GameCategory | 'all'>('all');
 
-  const allGames: Game[] = [...ownGames, ...demoGames];
+  const allGames: Game[] = [...ownGames, ...getExternalGames(), ...demoGames];
 
   const filteredGames = category === 'all'
     ? allGames

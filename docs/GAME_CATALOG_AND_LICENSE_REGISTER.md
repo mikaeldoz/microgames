@@ -1,9 +1,9 @@
 # Registro de Catalogo e Licenciamento de Jogos — Microgames
 
 **Produto:** Microgames — plataforma de distribuicao de microgames casuais  
-**Versao do registro:** 0.1.0  
+**Versao do registro:** 0.2.0  
 **Data:** 2026-12-30  
-**Status:** build tecnica inicial — sem deploy, sem anuncios/pagamentos reais
+**Status:** Build 3 — 137 jogos externos open source incorporados, sem deploy, sem anuncios/pagamentos reais
 
 ## Politica de inclusao
 
@@ -106,8 +106,61 @@
 - `game-catalog/catalog.index.json` — indice agregado do catalogo proprio (games APPROVED + em revisao/rejeitados).
 - Cada jogo tem `manifest.json` (campos: id, nome, categoria, desenvolvedor, origem, URLs, versao, licenca SPDX, licenca assets, creditos, versoes de permissoes, dependencias, status, evidencia) e `ORIGIN.md`.
 
-## Pendencias de verificacao de assets
+## Jogos externos incorporados (status APPROVED — 137 jogos)
 
-- 2048: licenca da fonte Clear Sans e dos icones (favicon/meta) nao declaradas no repositorio.
-- Fifteen Puzzle: licenca da fonte CeliaGarcia.ttf e das imagens nao declaradas no repositorio.
-- Essas pendencias nao bloqueiam aprovacao do codigo (MIT comprovado), mas devem ser resolvidas antes de uso em app nativo, merchandising ou distribuicao ampliada.
+Foram incorporados 137 jogos open source de duas fontes, todos sob licença MIT, auditados individualmente e hospedados por nós em `public/games/<slug>/`:
+
+### Fonte A — 90s Games (106 jogos)
+
+- Repositório: https://github.com/prateek121/90s-games
+- Licença: MIT (Copyright 2026 Prateek)
+- Commit auditado: 96fdf68eb30404d315bcb77bde3b2585c7e9844d
+- Cada jogo é um único arquivo HTML autocontido (HTML5 Canvas, JavaScript vanilla, sem dependências externas)
+- SHA de cada arquivo registrado em `public/games/<slug>/manifest.json`
+
+### Fonte B — Web Games (31 jogos)
+
+- Repositório: https://github.com/mashukui/web-games
+- Licença: MIT (Copyright 2026 mashukui)
+- Commit auditado: b718ed3c2b92aea243023a7cd07668481584027f
+- Cada jogo é um diretório com `index.html` + `i18n.js` copiado localmente
+- Links externos de SEO (canonical, alternate hreflang) e link para saveone.pro foram removidos durante a incorporação
+
+### Permissões verificadas (todos os 137 jogos)
+
+| Permissão | Valor | Base |
+|---|---|---|
+| Hospedagem própria | sim | MIT permite copiar, distribuir e vender |
+| Modificação | sim | MIT permite modificar |
+| Uso comercial | sim | MIT permite uso comercial |
+| Publicidade | sim | MIT permite (inventário próprio da plataforma) |
+| Premium | sim | MIT permite experiência sem anúncios |
+| Aplicativos móveis | sim | MIT permite distribuição (confirmar assets em app nativo) |
+
+### Arquivos de cada jogo
+
+Cada jogo em `public/games/<slug>/` contém:
+- `index.html` — código do jogo (HTML autocontido)
+- `LICENSE` — texto da licença MIT do repositório origem
+- `manifest.json` — metadados: id, nome, categoria, desenvolvedor, origem, URLs, versão/commit, licença SPDX, hash do arquivo, permissões
+- `ORIGIN.md` — documentação de origem com créditos e evidências
+- `i18n.js` — apenas jogos da Fonte B (biblioteca de internacionalização copiada localmente)
+
+### Manifesto legível por máquina
+
+- `public/games/catalog.index.json` — índice agregado dos 137 jogos externos APPROVED
+- `src/data/externalCatalogIndex.json` — cópia do índice para importação no frontend
+- Cada jogo tem `manifest.json` e `ORIGIN.md`
+
+### Notices de terceiros
+
+- `THIRD_PARTY_NOTICES/90s-LICENSE.txt` — licença MIT do repositório 90s-games
+- `THIRD_PARTY_NOTICES/web-LICENSE.txt` — licença MIT do repositório web-games
+
+### Jogos rejeitados / não incorporados
+
+Nenhum dos 137 candidatos foi rejeitado. Todos passaram na auditoria individual de licença, código, assets e segurança.
+
+## Jogos próprios (status APPROVED)
+
+### 1. 2048

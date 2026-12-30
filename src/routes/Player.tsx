@@ -7,6 +7,7 @@
 import { useParams } from 'react-router-dom';
 import { demoGames } from '../data/demoCatalog';
 import { ownGames } from '../data/ownCatalog';
+import { getExternalGames } from '../data/externalCatalog';
 import { GamePlayer } from '../components/GamePlayer';
 import { metrics } from '../lib/metrics';
 import type { Game } from '../types';
@@ -15,7 +16,7 @@ export function Player() {
   const { id } = useParams<{ id: string }>();
   const gameId = id ?? '';
 
-  const allGames: Game[] = [...ownGames, ...demoGames];
+  const allGames: Game[] = [...ownGames, ...getExternalGames(), ...demoGames];
   const game = allGames.find((g) => g.id === gameId);
 
   if (!game) {

@@ -3,9 +3,21 @@
  * Sem identidade visual; apenas contratos de dados.
  */
 
-export type GameCategory = 'satisfying' | 'sort-puzzle' | 'puzzle' | 'physics' | 'mini-simulation';
+export type GameCategory =
+  | 'satisfying'
+  | 'sort-puzzle'
+  | 'puzzle'
+  | 'physics'
+  | 'mini-simulation'
+  | 'arcade-reflex'
+  | 'satisfying-visual'
+  | 'physics-skill'
+  | 'rhythm-music'
+  | 'sort-color'
+  | 'arcade-adventure'
+  | 'racing-movement';
 
-export type GameProvider = 'demo' | 'gamemonetize' | 'own' | 'licensed';
+export type GameProvider = 'demo' | 'gamemonetize' | 'own' | 'external' | 'licensed';
 
 export interface GameAsset {
   /** URL da capa/thumbnail (apenas para demonstração; não hotlinkar em produção sem direito). */

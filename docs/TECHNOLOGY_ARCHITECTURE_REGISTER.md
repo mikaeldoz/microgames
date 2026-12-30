@@ -261,6 +261,23 @@ Status: Build técnica inicial — local, sem deploy, sem anúncios/pagamentos r
 
 ---
 
+## 16. ExternalGameAdapter + public/games/ (137 jogos externos open source)
+
+| Campo | Conteúdo |
+|---|---|
+| Responsabilidade | Exposição de 137 jogos externos aprovados (open source, hospedados por nós) pelo GameAdapterRegistry, desacoplada da aplicação. |
+| Problema que resolve | Ampliar o catálogo próprio sem depender de um único fornecedor externo (GameMonetize, GameDistribution etc.). Cada jogo é um pacote isolado em `public/games/<slug>/`. |
+| Por que escolhida | Handoff exige catálogo próprio de pelo menos 137 jogos reais, funcionais e autorizados para uso comercial. Duas fontes MIT verificadas: `prateek121/90s-games` (106 jogos) e `mashukui/web-games` (31 jogos). |
+| Integrações/dependências | `src/data/externalCatalog.ts`, `public/games/catalog.index.json`, `public/games/<slug>/` (index.html, LICENSE, manifest.json, ORIGIN.md), GameAdapterRegistry, allowlist, CSP/sandbox. |
+| Alternativas avaliadas | Importar em massa milhares de jogos de concorrentes (rejeitado — sem curadoria e sem verificação de licença individual); depender exclusivamente de GameMonetize (rejeitado — exige confirmação escrita e não permite Premium/app sem autorização). |
+| Riscos/limitações | Jogos da Fonte B originalmente carregavam `i18n.js` compartilhado e links de SEO/terceiros; esses foram removidos e o `i18n.js` copiado localmente. Alguns jogos usam `localStorage` para scores locais (nada sai do navegador). |
+| Requisitos de segurança | Auditoria individual de cada jogo (0 referências externas, 0 analytics, 0 chamadas de rede, 0 iframes aninhados). Origem na allowlist; iframe sandbox mínimo; nenhum token/credencial exposto ao contexto do jogo. |
+| Impacto desempenho/acessibilidade | ~18 MB total para 137 jogos (580 arquivos); jogos carregam sob demanda via iframe; tamanho do bundle principal não cresce com os jogos (349 KB JS). |
+| Custo dev/operação | Baixo (arquivos estáticos próprios, sem dependências externas). |
+| Testes/evidências | `tests/externalCatalog.test.ts` (16 testes: 137 jogos APPROVED, licença MIT, arquivos presentes, URL na allowlist, ausência de referências externas, direitos comerciais). |
+
+---
+
 ## Tecnologias NÃO adotadas nesta build (justificativa)
 
 | Tecnologia | Motivo de não adoção |
@@ -269,26 +286,29 @@ Status: Build técnica inicial — local, sem deploy, sem anúncios/pagamentos r
 | Docker | Não necessário para build web estática local. |
 | Terraform | Sem infraestrutura de nuvem provisionada. |
 | GitHub Actions | Sem CI/CD configurado nesta fase. |
-| Godot / Phaser / PixiJS | Jogos próprios não entram no escopo da Build 1 (catálogo de demonstração fictício). |
-| Mercado Pago / Wise | Não autorizados na Build 1 (apenas documentação de futura extensão). |
+| Godot / Phaser / PixiJS | Jogos próprios não entram no escopo desta fase (jogos são HTML/Canvas vanilla). |
+| Mercado Pago / Wise | Não autorizados nesta build (apenas documentação de futura extensão). |
 | Google Play Billing / Apple IAP | Fase de aplicativos futura; não implementado agora. |
 | AdSense / H5 Games Ads / AdMob reais | Slots desativados por feature flag; nenhum ID real ou tag ativo. |
 | Cloudflare Pages/Workers | Avaliados para hospedagem futura; não provisionados nesta build (sem recursos pagos). |
 
 ---
 
-## Critérios de validação da Build 2 (catalogo próprio)
+## Critérios de validação da Build 3 (137 jogos externos)
 
 - [x] `npx tsc --noEmit` sem erros
-- [x] `npm test`: 37 testes passando em 7 arquivos (inclui catalogo próprio e OwnGameAdapter)
-- [x] `npm run build`: build bem-sucedido (275 KB JS, 87 KB gzip)
+- [x] `npm test`: 53 testes passando em 8 arquivos (inclui catalogo externo com 137 jogos)
+- [x] `npm run build`: build bem-sucedido (349 KB JS, 94 KB gzip)
 - [x] Allowlist rejeita domínios arbitrários
 - [x] Player iframe resolve URL relativa contra a origem dos jogos e valida origem na allowlist
 - [x] Nenhum anúncio/pagamento real ativado (feature flags false)
 - [x] Sem credenciais reais no repositório (placeholders apenas)
 - [x] Sem identidade visual definida (estrutura neutra)
-- [x] Dois jogos APPROVED incorporados com licença MIT comprovada (2048, Fifteen Puzzle)
-- [x] Registros NEEDS_PERMISSION documentados (Water Sort GPL-3.0, Stick Portal sem licença)
+- [x] 137 jogos externos APPROVED incorporados, todos com licença MIT comprovada
+- [x] Cada jogo auditado individualmente (0 referências externas, 0 analytics, 0 chamadas de rede)
+- [x] ~18 MB total de armazenamento para 137 jogos (580 arquivos)
+- [x] Relatorio de seguranca dos jogos externos em `docs/RELATORIO_SEGURANCA_JOGOS_EXTERNOS.md`
+- [x] Notices de terceiros em `THIRD_PARTY_NOTICES/`
 
 ---
 
@@ -298,7 +318,7 @@ Status: Build técnica inicial — local, sem deploy, sem anúncios/pagamentos r
 - **Licença open source do produto:** não definida. Comparar AGPL-3.0 (copyleft forte, obriga divulgação de fonte de derivados) vs Apache-2.0 (permissivo, patentes expressas, compatível com modelo comercial). Escolher antes de publicar como open source.
 - Público prioritário e mercados de lançamento.
 - Confirmação escrita do GameMonetize para Premium sem anúncios e app nativo/WebView.
-- Verificação de licença de assets (fontes/ícones) de 2048 (Clear Sans) e Fifteen Puzzle (CeliaGarcia.ttf, imagens) antes de app nativo/merchandising.
+- Verificação de licença de assets (fontes/ícones) dos jogos próprios (2048, Fifteen Puzzle) antes de app nativo/merchandising.
 - Stack final do aplicativo móvel.
 - Serviços de nuvem de produção (AWS vs. Cloudflare vs. outra).
 - Ativação de Stripe live mode e contas de anúncios aprovadas.
